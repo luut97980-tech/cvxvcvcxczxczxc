@@ -1,0 +1,33 @@
+{
+  "version": "2.34.0",
+  "build": "234401",
+  "clients": [
+    "vng"
+  ],
+  "variant": "speed",
+  "date": "2026-11-27",
+  "unique_fields": 74,
+  "source_bindings": 82,
+  "method_rva_entries": 9,
+  "dynamic_targets": 48,
+  "dynamic_spans": 50,
+  "native_binary_verified": true,
+  "metadata_hash_pinned": true,
+  "metadata_hash": "641917b6ef6fff680db9a4e5a9f12d0ab7681efa1ef1dcebc76005b56cc40f88",
+  "real_executable_header_patch_test": "passed in memory; original input not modified",
+  "native_header_matches_supplied_binary": true,
+  "portable_tests": {
+    "mobile_ui": "passed",
+    "backend_api": "passed",
+    "app_metadata": "passed",
+    "native_profile": "passed",
+    "speed_backend": "passed",
+    "python_ipa": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.026s\n\nOK"
+  },
+  "native_ios_build": false,
+  "device_tested": false,
+  "capture_exclusion_verified": false,
+  "keyboard_fix_verified": false,
+  "scope": "Static file checks and portable tests; no whole-game semantic or MethodInfo ABI validation",
+  "ui_capture_and_lifecycle_fix_preserved": true
+}

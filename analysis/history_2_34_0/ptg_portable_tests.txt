@@ -1,0 +1,32 @@
+license_policy compile: 0
+
+license_policy run: 0
+
+app_metadata compile: 0
+
+app_metadata run: 0
+PASS: matching installed metadata, cache divergence, fallback, rejected mismatches and explicit observed values.
+
+native_profile compile: 0
+
+native_profile run: 0
+
+backend_api compile: 0
+
+backend_api run: 0
+
+mobile_ui compile: 0
+
+mobile_ui run: 0
+Verified again after correcting expected floating Speed label to match the 1.1x lobby setting.
+
+speed_backend compile: 0
+
+speed_backend run: 0
+
+Python: 0
+....................
+----------------------------------------------------------------------
+Ran 20 tests in 0.028s
+
+OK

@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "clients": {
+    "vng": {
+      "dump_sha256": "a013c3635371edb7bf3c5475473d1432f608f698dc68d8a13a4d38d14ba8ae1a",
+      "framework_sha256": "11cd891751548cd4692d48630331be73347d8d8c0cff4e11659fcf777d20a2d4",
+      "fields": {
+        "_stableMoveSpd": {
+          "type": "float",
+          "offset": 72
+        },
+        "_stableAirMoveSpeed": {
+          "type": "float",
+          "offset": 124
+        }
+      },
+      "controller_field": {
+        "name": "ActorControl.kunit",
+        "offset": "0xa0"
+      },
+      "getters": {
+        "get_maxStableMoveSpeed": {
+          "rva": "0x382f270",
+          "native_prefix_hex": "09304139a9000036005040bd092c40b9e900003508000014004840bd015440bd0028211e092c40b969000034013040bd0008211e000080d2e1fdcc17",
+          "verified_load": "LDR S0, [X0, #0x48]"
+        },
+        "get_maxAirMoveSpeed": {
+          "rva": "0x382f328",
+          "native_prefix_hex": "007c40bd015c40bd0028211e000080d2bdfdcc1708644239880000362800805200010012c0035fd60868423900010012c0035fd601b0023900b000bd",
+          "verified_load": "LDR S0, [X0, #0x7c]"
+        }
+      }
+    }
+  },
+  "scope": "field identities and native getter loads; no in-game speed/account safety validation"
+}

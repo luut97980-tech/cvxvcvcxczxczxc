@@ -1,0 +1,66 @@
+{
+  "update": "Speed step 0.01x",
+  "baseline_source_library_version": 12,
+  "step": 0.01,
+  "default": 1.0,
+  "minimum": 1.0,
+  "maximum": 10.0,
+  "storage_units_per_factor": 100,
+  "display_decimals": 2,
+  "portable_cpp_programs_passed": 6,
+  "python_tests_passed": 92,
+  "apple_native_tests_skipped": 4,
+  "native_ios_plugin_compiled": false,
+  "iphone_tested": false,
+  "legacy_settings_migration_tested_portably": true,
+  "per_variant": {
+    "2.34.1_vng_no_speed": {
+      "mobile_ui_test": {
+        "run": 0,
+        "output": ""
+      },
+      "python": {
+        "run": 0,
+        "output": ".....................s\n----------------------------------------------------------------------\nRan 22 tests in 0.047s\n\nOK (skipped=1)\n"
+      }
+    },
+    "2.34.1_vng_speed": {
+      "mobile_ui_test": {
+        "run": 0,
+        "output": ""
+      },
+      "speed_backend_test": {
+        "run": 0,
+        "output": ""
+      },
+      "python": {
+        "run": 0,
+        "output": ".........................s\n----------------------------------------------------------------------\nRan 26 tests in 0.050s\n\nOK (skipped=1)\n"
+      }
+    },
+    "PTG_2.34.1_VNG_Modern_NoSpeed": {
+      "mobile_ui_test": {
+        "run": 0,
+        "output": ""
+      },
+      "python": {
+        "run": 0,
+        "output": ".....................s\n----------------------------------------------------------------------\nRan 22 tests in 0.048s\n\nOK (skipped=1)\n"
+      }
+    },
+    "PTG_2.34.1_VNG_Modern_Speed": {
+      "mobile_ui_test": {
+        "run": 0,
+        "output": ""
+      },
+      "speed_backend_test": {
+        "run": 0,
+        "output": ""
+      },
+      "python": {
+        "run": 0,
+        "output": ".........................s\n----------------------------------------------------------------------\nRan 26 tests in 0.050s\n\nOK (skipped=1)\n"
+      }
+    }
+  }
+}

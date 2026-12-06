@@ -1,0 +1,686 @@
+[
+  {
+    "namespace": "",
+    "class": "AntiCheatListener",
+    "method": "get_IsCheating",
+    "return": "Bool",
+    "vng": [
+      {
+        "name": "get_IsCheating",
+        "signature": "public bool get_IsCheating()",
+        "rva": 52804324,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "AntiCheatListener",
+    "method": "CheckDetect",
+    "return": "Bool",
+    "vng": [
+      {
+        "name": "CheckDetect",
+        "signature": "private bool CheckDetect(AntiCheatListener.HType type)",
+        "rva": 52804408,
+        "params": "AntiCheatListener.HType type"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "AntiCheatListener",
+    "method": "OnSpeedHackDetected",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "OnSpeedHackDetected",
+        "signature": "public void OnSpeedHackDetected()",
+        "rva": 52804580,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "AntiCheatListener",
+    "method": "OnSpeedHackDetectedGpresto",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "OnSpeedHackDetectedGpresto",
+        "signature": "public void OnSpeedHackDetectedGpresto()",
+        "rva": 52804716,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "AntiCheatListener",
+    "method": "OnTimeCheatingDetected",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "OnTimeCheatingDetected",
+        "signature": "public void OnTimeCheatingDetected()",
+        "rva": 52804864,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "AntiCheatListener",
+    "method": "OnObscuredTypeCheatingDetected",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "OnObscuredTypeCheatingDetected",
+        "signature": "public void OnObscuredTypeCheatingDetected()",
+        "rva": 52804872,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "AntiCheatListener",
+    "method": "OnTableCheatingDetected",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "OnTableCheatingDetected",
+        "signature": "public void OnTableCheatingDetected(string ment = \"\")",
+        "rva": 52805008,
+        "params": "string ment = \"\""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "AntiCheatListener",
+    "method": "OnOtherCheatingDetected",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "OnOtherCheatingDetected",
+        "signature": "public void OnOtherCheatingDetected(AntiCheatListener.HType otherNo, string ment = \"\")",
+        "rva": 52805116,
+        "params": "AntiCheatListener.HType otherNo, string ment = \"\""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "AntiCheatListener",
+    "method": "OnAnimationSpeedCheatDetect",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "OnAnimationSpeedCheatDetect",
+        "signature": "public void OnAnimationSpeedCheatDetect(AnimancerState state)",
+        "rva": 52805276,
+        "params": "AnimancerState state"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "AntiCheatListener",
+    "method": "LateUpdate",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "LateUpdate",
+        "signature": "private void LateUpdate()",
+        "rva": 52806092,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "ModuleSystem",
+    "method": "ModuleReceiveCB",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "ModuleReceiveCB",
+        "signature": "private void ModuleReceiveCB(int idx, string ment = \"\")",
+        "rva": 51776108,
+        "params": "int idx, string ment = \"\""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "ModuleSystem",
+    "method": "CheckCheatDetect",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "CheckCheatDetect",
+        "signature": "private void CheckCheatDetect()",
+        "rva": 51779476,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "PlayTogether.Network.Native",
+    "class": "NetNativeProtocol",
+    "method": "SendToCheatDetect",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "SendToCheatDetect",
+        "signature": "public void SendToCheatDetect(int type, string comment)",
+        "rva": 58528548,
+        "params": "int type, string comment"
+      }
+    ]
+  },
+  {
+    "namespace": "PlayTogether.Network.Native",
+    "class": "NetNativeProtocol",
+    "method": "PID_CHEAT_HackDetection",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "PID_CHEAT_HackDetection",
+        "signature": "public void PID_CHEAT_HackDetection(Protocol protocol)",
+        "rva": 58528904,
+        "params": "Protocol protocol"
+      }
+    ]
+  },
+  {
+    "namespace": "KinematicCharacterController",
+    "class": "KinematicCharacterMotor",
+    "method": "get_CheatDetect",
+    "return": "Bool",
+    "vng": [
+      {
+        "name": "get_CheatDetect",
+        "signature": "public bool get_CheatDetect()",
+        "rva": 54400000,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "KinematicCharacterController",
+    "class": "KinematicCharacterMotor",
+    "method": "set_CheatDetect",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "set_CheatDetect",
+        "signature": "public void set_CheatDetect(bool value)",
+        "rva": 54400200,
+        "params": "bool value"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "ActorControl",
+    "method": "SetCheatDetect",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "SetCheatDetect",
+        "signature": "public virtual void SetCheatDetect()",
+        "rva": 59590572,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "ActorCharacterControl",
+    "method": "SetCheatDetect",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "SetCheatDetect",
+        "signature": "public override void SetCheatDetect()",
+        "rva": 61140268,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "VehicleControl",
+    "method": "SetCheatDetect",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "SetCheatDetect",
+        "signature": "public override void SetCheatDetect()",
+        "rva": 61731668,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "BoardMiniGamePlinko",
+    "method": "OnCheatDetected",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "OnCheatDetected",
+        "signature": "private void OnCheatDetected(string message)",
+        "rva": 65238928,
+        "params": "string message"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "BoardMiniGamePlinko",
+    "method": "CheckPhysicsValues",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "CheckPhysicsValues",
+        "signature": "private void CheckPhysicsValues()",
+        "rva": 65237668,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "SpeedHackScanner",
+    "method": "Update",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "Update",
+        "signature": "private void Update()",
+        "rva": 46767356,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "SpeedHackScanner",
+    "method": "OnApplicationPause",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "OnApplicationPause",
+        "signature": "private void OnApplicationPause(bool pause)",
+        "rva": 46767220,
+        "params": "bool pause"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "class": "SpeedHackScanner",
+    "method": "OnApplicationFocus",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "OnApplicationFocus",
+        "signature": "private void OnApplicationFocus(bool hasFocus)",
+        "rva": 46767084,
+        "params": "bool hasFocus"
+      }
+    ]
+  },
+  {
+    "namespace": "GPresto.Protector",
+    "class": "SpeedHack",
+    "method": "IsDetect",
+    "return": "Bool",
+    "vng": [
+      {
+        "name": "IsDetect",
+        "signature": "public static bool IsDetect()",
+        "rva": 146175756,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "GPresto.Protector.Engine",
+    "class": "GPrestoEngine",
+    "method": "IsDetect",
+    "return": "Bool",
+    "vng": [
+      {
+        "name": "IsDetect",
+        "signature": "public static bool IsDetect()",
+        "rva": 146268072,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "GPresto.Protector.Engine",
+    "class": "GPrestoEngine",
+    "method": "SendDetectionLog",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "SendDetectionLog",
+        "signature": "public static void SendDetectionLog(int type_code)",
+        "rva": 146174656,
+        "params": "int type_code"
+      }
+    ]
+  },
+  {
+    "namespace": "GPresto.Protector.Engine",
+    "class": "GPrestoIOS",
+    "method": "SendDetectionLog",
+    "return": "Bool",
+    "vng": [
+      {
+        "name": "SendDetectionLog",
+        "signature": "public bool SendDetectionLog(int type_code)",
+        "rva": 146263988,
+        "params": "int type_code"
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Time",
+    "class": "SpeedHackProofTime",
+    "method": "OnSpeedHackDetected",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "OnSpeedHackDetected",
+        "signature": "private void OnSpeedHackDetected()",
+        "rva": 45518588,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "SpeedHackDetector",
+    "method": "Update",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "Update",
+        "signature": "private void Update()",
+        "rva": 45761932,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "SpeedHackDetector",
+    "method": "TriggerDetection",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "TriggerDetection",
+        "signature": "public void TriggerDetection()",
+        "rva": 45761416,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "SpeedHackDetector",
+    "method": "StartDetectionAutomatically",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "StartDetectionAutomatically",
+        "signature": "protected override void StartDetectionAutomatically()",
+        "rva": 45762796,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "SpeedHackDetector",
+    "method": "IsTicksCheated",
+    "return": "Bool",
+    "vng": [
+      {
+        "name": "IsTicksCheated",
+        "signature": "private bool IsTicksCheated(long ticks, ref long previousTicks, long reliableDelta)",
+        "rva": 45762636,
+        "params": "long ticks, ref long previousTicks, long reliableDelta"
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "TimeCheatingDetector",
+    "method": "Update",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "Update",
+        "signature": "private void Update()",
+        "rva": 45764052,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "TimeCheatingDetector",
+    "method": "TriggerDetection",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "TriggerDetection",
+        "signature": "public void TriggerDetection()",
+        "rva": 45770504,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "TimeCheatingDetector",
+    "method": "StartDetectionAutomatically",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "StartDetectionAutomatically",
+        "signature": "protected override void StartDetectionAutomatically()",
+        "rva": 45771996,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "TimeCheatingDetector",
+    "method": "ForceCheck",
+    "return": "Bool",
+    "vng": [
+      {
+        "name": "ForceCheck",
+        "signature": "public bool ForceCheck()",
+        "rva": 45770896,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "TimeCheatingDetector",
+    "method": "IsReadyForForceCheck",
+    "return": "Bool",
+    "vng": [
+      {
+        "name": "IsReadyForForceCheck",
+        "signature": "public bool IsReadyForForceCheck()",
+        "rva": 45771044,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "WallHackDetector",
+    "method": "Update",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "Update",
+        "signature": "private void Update()",
+        "rva": 45795200,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "WallHackDetector",
+    "method": "FixedUpdate",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "FixedUpdate",
+        "signature": "private void FixedUpdate()",
+        "rva": 45794788,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "WallHackDetector",
+    "method": "TriggerDetection",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "TriggerDetection",
+        "signature": "public void TriggerDetection()",
+        "rva": 45793876,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "WallHackDetector",
+    "method": "StartDetectionAutomatically",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "StartDetectionAutomatically",
+        "signature": "protected override void StartDetectionAutomatically()",
+        "rva": 45795712,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "WallHackDetector",
+    "method": "Detect",
+    "return": "Bool",
+    "vng": [
+      {
+        "name": "Detect",
+        "signature": "private bool Detect()",
+        "rva": 45795108,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "InjectionDetector",
+    "method": "StartDetectionAutomatically",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "StartDetectionAutomatically",
+        "signature": "protected override void StartDetectionAutomatically()",
+        "rva": 45755116,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "InjectionDetector",
+    "method": "StartDetection",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "StartDetection",
+        "signature": "public static void StartDetection()",
+        "rva": 45754524,
+        "params": ""
+      },
+      {
+        "name": "StartDetection",
+        "signature": "public static void StartDetection(Action<string> callback)",
+        "rva": 45754672,
+        "params": "Action<string> callback"
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "ObscuredCheatingDetector",
+    "method": "TriggerDetection",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "TriggerDetection",
+        "signature": "public void TriggerDetection()",
+        "rva": 45757952,
+        "params": ""
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "ObscuredCheatingDetector",
+    "method": "OnCheatingDetected",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "OnCheatingDetected",
+        "signature": "internal void OnCheatingDetected(IObscuredType type, object decrypted, object fake)",
+        "rva": 45758352,
+        "params": "IObscuredType type, object decrypted, object fake"
+      },
+      {
+        "name": "OnCheatingDetected",
+        "signature": "internal void OnCheatingDetected(IObscuredType type, bool hashValid, object decrypted, object fake)",
+        "rva": 45758576,
+        "params": "IObscuredType type, bool hashValid, object decrypted, object fake"
+      }
+    ]
+  },
+  {
+    "namespace": "CodeStage.AntiCheat.Detectors",
+    "class": "ObscuredCheatingDetector",
+    "method": "StartDetectionAutomatically",
+    "return": "Void",
+    "vng": [
+      {
+        "name": "StartDetectionAutomatically",
+        "signature": "protected override void StartDetectionAutomatically()",
+        "rva": 45758800,
+        "params": ""
+      }
+    ]
+  }
+]

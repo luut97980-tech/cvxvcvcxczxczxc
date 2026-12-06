@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-19",
+  "variant": "speed",
+  "portable_tests": {
+    "mobile_ui": "passed",
+    "backend_api": "passed",
+    "app_metadata": "passed",
+    "native_profile": "passed",
+    "speed_backend": "passed",
+    "python_ipa": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.026s\n\nOK"
+  },
+  "repeated_suspend_preserves_switches": "passed",
+  "compiler": "g++ C++20, assertions enabled",
+  "native_ios_build": false,
+  "device_tested": false,
+  "keyboard_fix_device_verified": false,
+  "note": "UI implementation preserved; portable tests rerun. Not tested on iPhone.",
+  "version": "2.34.0",
+  "capture_behavior": "superseded by VALIDATION_CAPTURE_FIX.json; local-visible secure canvas requested",
+  "build": "234401",
+  "clients": [
+    "vng"
+  ]
+}

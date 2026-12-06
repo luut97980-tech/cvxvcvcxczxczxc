@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "variant": "speed",
+  "changes": [
+    "modern_card_ui",
+    "removed_spam_jump",
+    "removed_stop_all_button"
+  ],
+  "cpp_suites_passed": 6,
+  "python_tests_passed": 20,
+  "ios_plugin_compiled": false,
+  "iphone_tested": false,
+  "preview": "source-rendered with illustrative model data"
+}

@@ -1,0 +1,26 @@
+{
+  "version": "2.34.0",
+  "build": "234401",
+  "scope": "local-visible capture-exclusion request, not device-verified",
+  "native_ios_build": false,
+  "device_tested": false,
+  "capture_exclusion_verified": false,
+  "keyboard_fix_verified": false,
+  "ui_tests": "passed",
+  "game_backend_unchanged": true,
+  "native_profiles_unchanged": true,
+  "application_lifecycle_unchanged": true,
+  "warning": "UI tests do not validate UIKit secure canvas behavior or remote capture output",
+  "clients": [
+    "vng"
+  ],
+  "portable_tests": {
+    "mobile_ui": "passed",
+    "backend_api": "passed",
+    "app_metadata": "passed",
+    "native_profile": "passed",
+    "speed_backend": "passed",
+    "python_ipa": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.026s\n\nOK"
+  },
+  "note": "UI implementation preserved; portable tests rerun. Not tested on iPhone."
+}

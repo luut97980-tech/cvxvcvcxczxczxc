@@ -1,0 +1,145 @@
+{
+  "version": "2.34.1",
+  "build": "235046",
+  "client": "vng",
+  "inputs": {
+    "dump(10).cs": {
+      "sha256": "74df65e8ea5a925eae23f4be86761c8b0926e59eac1e561544de3b7959851c0d",
+      "size": 81827485
+    },
+    "UnityFramework(8)": {
+      "sha256": "bff835f9984cd01ced979d138b1dd096323f678f61f868b8f42d4a827e739491",
+      "size": 230572608
+    },
+    "Info(5).plist": {
+      "sha256": "b9dda15fa22f2f7f7847316d35941fb34aa612a6acfadb4c1001ec343dcb62fa",
+      "size": 29575
+    },
+    "PLAYTOGETHERVNG(1)": {
+      "sha256": "5bfa33597f392050e694736c48954b09bec1a7d6498a60512aa6e9f0d893c2e9",
+      "size": 94544
+    },
+    "global-metadata(9).dat": {
+      "sha256": "134faa1683d12bd74182c1017160a5a3e3d802c1575ef88e9d27a3d5de497836",
+      "size": 30928460
+    }
+  },
+  "metadata_format": [
+    4205910959,
+    39
+  ],
+  "field_changes": [],
+  "method_rva_changes": [
+    {
+      "client": "vng",
+      "namespace": "",
+      "class": "ActorSystem",
+      "signature": "public ActorCharacter get_MyActorCharacter()",
+      "old_rva": "0x37c2520",
+      "rva": "0x39bd194",
+      "native_bytes_verified": true,
+      "verification_scope": "Supplied VNG 2.34.1 dump identity and __TEXT bytes; no device execution",
+      "native_prefix_hex": "002c40f9c0035fd6003040f9c0035fd6",
+      "previous_2_34_0_rva": "0x39bc940"
+    },
+    {
+      "client": "vng",
+      "namespace": "",
+      "class": "ActorSystem",
+      "signature": "public Dictionary<long, ActorCharacter> get_OtherActorCharacter()",
+      "old_rva": "0x37c2538",
+      "rva": "0x39bd1ac",
+      "native_bytes_verified": true,
+      "verification_scope": "Supplied VNG 2.34.1 dump identity and __TEXT bytes; no device execution",
+      "native_prefix_hex": "003840f9c0035fd6003c40f9c0035fd6",
+      "previous_2_34_0_rva": "0x39bc958"
+    },
+    {
+      "client": "vng",
+      "namespace": "UnityEngine",
+      "class": "Camera",
+      "signature": "public static Camera get_main()",
+      "old_rva": "0xa16ef0c",
+      "rva": "0xa3f0784",
+      "native_bytes_verified": true,
+      "verification_scope": "Supplied VNG 2.34.1 dump identity and __TEXT bytes; no device execution",
+      "native_prefix_hex": "f44fbea9fd7b01a9fd430091f3880190",
+      "previous_2_34_0_rva": "0xa3efd1c"
+    },
+    {
+      "client": "vng",
+      "namespace": "UnityEngine",
+      "class": "Camera",
+      "signature": "public Vector3 WorldToViewportPoint(Vector3 position, Camera.MonoOrStereoscopicEye eye)",
+      "old_rva": "0xa16d860",
+      "rva": "0xa3ef0d8",
+      "native_bytes_verified": true,
+      "verification_scope": "Supplied VNG 2.34.1 dump identity and __TEXT bytes; no device execution",
+      "native_prefix_hex": "ff4301d1f65702a9f44f03a9fd7b04a9",
+      "previous_2_34_0_rva": "0xa3ee670"
+    },
+    {
+      "client": "vng",
+      "namespace": "UnityEngine",
+      "class": "Camera",
+      "signature": "public Vector3 WorldToViewportPoint(Vector3 position)",
+      "old_rva": "0xa16dd04",
+      "rva": "0xa3ef57c",
+      "native_bytes_verified": true,
+      "verification_scope": "Supplied VNG 2.34.1 dump identity and __TEXT bytes; no device execution",
+      "native_prefix_hex": "ff0301d1f44f02a9fd7b03a9fdc30091",
+      "previous_2_34_0_rva": "0xa3eeb14"
+    },
+    {
+      "client": "vng",
+      "namespace": "UnityEngine",
+      "class": "Transform",
+      "signature": "public Vector3 get_position()",
+      "old_rva": "0xa22fc00",
+      "rva": "0xa4b189c",
+      "native_bytes_verified": true,
+      "verification_scope": "Supplied VNG 2.34.1 dump identity and __TEXT bytes; no device execution",
+      "native_prefix_hex": "ffc300d1f44f01a9fd7b02a9fd830091",
+      "previous_2_34_0_rva": "0xa4b0e34"
+    },
+    {
+      "client": "vng",
+      "namespace": "",
+      "class": "ActorControl",
+      "signature": "public virtual void OnJump()",
+      "old_rva": "0x35682d0",
+      "rva": "0x38d3dd4",
+      "native_bytes_verified": true,
+      "verification_scope": "Supplied VNG 2.34.1 dump identity and __TEXT bytes; no device execution",
+      "native_prefix_hex": "c0035fd6c0035fd6c0035fd6c0035fd6",
+      "previous_2_34_0_rva": "0x38d3580"
+    },
+    {
+      "client": "vng",
+      "namespace": "",
+      "class": "ActorDefaultControlPlayer",
+      "signature": "public override void OnJump()",
+      "old_rva": "0x37676f4",
+      "rva": "0x3961e64",
+      "native_bytes_verified": true,
+      "verification_scope": "Supplied VNG 2.34.1 dump identity and __TEXT bytes; no device execution",
+      "native_prefix_hex": "f44fbea9fd7b01a9fd43009108404039",
+      "previous_2_34_0_rva": "0x3961610"
+    },
+    {
+      "client": "vng",
+      "namespace": "",
+      "class": "ActorMiniGameControl",
+      "signature": "public override void OnJump()",
+      "old_rva": "0x385df48",
+      "rva": "0x3a56d64",
+      "native_bytes_verified": true,
+      "verification_scope": "Supplied VNG 2.34.1 dump identity and __TEXT bytes; no device execution",
+      "native_prefix_hex": "f657bda9f44f01a9fd7b02a9fd830091",
+      "previous_2_34_0_rva": "0x3a56510"
+    }
+  ],
+  "framework_uuid": "9e1f3ccb97373a57a2d9f76f2a84f7bb",
+  "native_binary_verified": true,
+  "device_tested": false
+}

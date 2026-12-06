@@ -1,0 +1,1 @@
+Prior source fails live-stun fixture: guard_before_fix: tests/collision_features_test.cpp:85: int main(): Assertion `has(&hazard)&&backend.featureApplied(MiniGuard)' failed.

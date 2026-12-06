@@ -1,0 +1,21 @@
+{
+  "revision": "SignedR1",
+  "production_public_key_configured": true,
+  "native_ios_built": false,
+  "native_device_tested": false,
+  "python_packaging_tests_passed": 25,
+  "portable_cpp_tests_passed": 6,
+  "apple_signature_test_skipped_here": true,
+  "native_signature_fixture_count": 19,
+  "feature_backend_and_ui_source_unchanged": false,
+  "transport": "HTTP (HTTPS migration pending)",
+  "public_key_pkcs1_sha256": "13c1ec402331cc9ac2d994efbda4486fa5966ade8e8400014f84a49d1f8bae67",
+  "public_key_source": "user-provided ios_license_public_key.der",
+  "public_key_server_response_verified": false,
+  "trust_header_compiled_portably": true,
+  "feature_revision": "FeaturesR8",
+  "public_key_retained": true,
+  "guard_fix": "life-policy/local-query",
+  "guard_fix_native_tested": false,
+  "full_map_invulnerability_confirmed": false
+}

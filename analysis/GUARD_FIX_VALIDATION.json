@@ -1,0 +1,110 @@
+{
+  "update": "KMG guard eligibility and local query repair",
+  "source_library_baseline_version": 13,
+  "baseline_live_stun_regression_failed": true,
+  "portable_cpp_programs_passed": 18,
+  "python_packaging_tests_passed": 92,
+  "apple_native_tests_skipped": 4,
+  "native_ios_built": false,
+  "iphone_gameplay_tested": false,
+  "all_map_invulnerability_confirmed": false,
+  "complete_pc_dead_report_hook_port": false,
+  "per_variant": {
+    "2.34.1_vng_no_speed": {
+      "mini_guard_life_test": {
+        "run": 0,
+        "output": ""
+      },
+      "collision_features_test": {
+        "run": 0,
+        "output": ""
+      },
+      "backend_api_test": {
+        "run": 0,
+        "output": ""
+      },
+      "mobile_ui_test": {
+        "run": 0,
+        "output": ""
+      },
+      "python": {
+        "run": 0,
+        "output": ".....................s\n----------------------------------------------------------------------\nRan 22 tests in 0.070s\n\nOK (skipped=1)\n"
+      }
+    },
+    "2.34.1_vng_speed": {
+      "mini_guard_life_test": {
+        "run": 0,
+        "output": ""
+      },
+      "collision_features_test": {
+        "run": 0,
+        "output": ""
+      },
+      "backend_api_test": {
+        "run": 0,
+        "output": ""
+      },
+      "mobile_ui_test": {
+        "run": 0,
+        "output": ""
+      },
+      "speed_backend_test": {
+        "run": 0,
+        "output": ""
+      },
+      "python": {
+        "run": 0,
+        "output": ".........................s\n----------------------------------------------------------------------\nRan 26 tests in 0.050s\n\nOK (skipped=1)\n"
+      }
+    },
+    "PTG_2.34.1_VNG_Modern_NoSpeed": {
+      "mini_guard_life_test": {
+        "run": 0,
+        "output": ""
+      },
+      "collision_features_test": {
+        "run": 0,
+        "output": ""
+      },
+      "backend_api_test": {
+        "run": 0,
+        "output": ""
+      },
+      "mobile_ui_test": {
+        "run": 0,
+        "output": ""
+      },
+      "python": {
+        "run": 0,
+        "output": ".....................s\n----------------------------------------------------------------------\nRan 22 tests in 0.047s\n\nOK (skipped=1)\n"
+      }
+    },
+    "PTG_2.34.1_VNG_Modern_Speed": {
+      "mini_guard_life_test": {
+        "run": 0,
+        "output": ""
+      },
+      "collision_features_test": {
+        "run": 0,
+        "output": ""
+      },
+      "backend_api_test": {
+        "run": 0,
+        "output": ""
+      },
+      "mobile_ui_test": {
+        "run": 0,
+        "output": ""
+      },
+      "speed_backend_test": {
+        "run": 0,
+        "output": ""
+      },
+      "python": {
+        "run": 0,
+        "output": ".........................s\n----------------------------------------------------------------------\nRan 26 tests in 0.051s\n\nOK (skipped=1)\n"
+      }
+    }
+  }
+}

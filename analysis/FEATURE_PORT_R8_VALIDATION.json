@@ -1,0 +1,145 @@
+{
+  "revision": "FeaturesR8",
+  "game_version": "VNG 2.34.1 / 235046",
+  "source_library_baseline_version": 11,
+  "portable_cpp_programs_passed": 26,
+  "python_packaging_tests_passed": 92,
+  "apple_native_tests_skipped": 4,
+  "server_web_discord_monitor_tests_passed": 48,
+  "native_ios_plugin_compiled": false,
+  "ipa_signed": false,
+  "iphone_gameplay_tested": false,
+  "live_discord_tested": false,
+  "live_hosting_tested": false,
+  "public_key_pkcs1_sha256": "13c1ec402331cc9ac2d994efbda4486fa5966ade8e8400014f84a49d1f8bae67",
+  "per_variant": {
+    "2.34.1_vng_no_speed": {
+      "license_policy_test": {
+        "run": 0,
+        "output": ""
+      },
+      "app_metadata_test": {
+        "run": 0,
+        "output": "PASS: matching installed metadata, cache divergence, fallback, rejected mismatches and explicit observed values.\n"
+      },
+      "native_profile_test": {
+        "run": 0,
+        "output": ""
+      },
+      "collision_features_test": {
+        "run": 0,
+        "output": ""
+      },
+      "backend_api_test": {
+        "run": 0,
+        "output": ""
+      },
+      "mobile_ui_test": {
+        "run": 0,
+        "output": ""
+      },
+      "python": {
+        "run": 0,
+        "output": ".....................s\n----------------------------------------------------------------------\nRan 22 tests in 0.047s\n\nOK (skipped=1)\n"
+      }
+    },
+    "2.34.1_vng_speed": {
+      "license_policy_test": {
+        "run": 0,
+        "output": ""
+      },
+      "app_metadata_test": {
+        "run": 0,
+        "output": "PASS: matching installed metadata, cache divergence, fallback, rejected mismatches and explicit observed values.\n"
+      },
+      "native_profile_test": {
+        "run": 0,
+        "output": ""
+      },
+      "collision_features_test": {
+        "run": 0,
+        "output": ""
+      },
+      "backend_api_test": {
+        "run": 0,
+        "output": ""
+      },
+      "mobile_ui_test": {
+        "run": 0,
+        "output": ""
+      },
+      "speed_backend_test": {
+        "run": 0,
+        "output": ""
+      },
+      "python": {
+        "run": 0,
+        "output": ".........................s\n----------------------------------------------------------------------\nRan 26 tests in 0.049s\n\nOK (skipped=1)\n"
+      }
+    },
+    "PTG_2.34.1_VNG_Modern_NoSpeed": {
+      "license_policy_test": {
+        "run": 0,
+        "output": ""
+      },
+      "app_metadata_test": {
+        "run": 0,
+        "output": "PASS: matching installed metadata, cache divergence, fallback, rejected mismatches and explicit observed values.\n"
+      },
+      "native_profile_test": {
+        "run": 0,
+        "output": ""
+      },
+      "collision_features_test": {
+        "run": 0,
+        "output": ""
+      },
+      "backend_api_test": {
+        "run": 0,
+        "output": ""
+      },
+      "mobile_ui_test": {
+        "run": 0,
+        "output": ""
+      },
+      "python": {
+        "run": 0,
+        "output": ".....................s\n----------------------------------------------------------------------\nRan 22 tests in 0.054s\n\nOK (skipped=1)\n"
+      }
+    },
+    "PTG_2.34.1_VNG_Modern_Speed": {
+      "license_policy_test": {
+        "run": 0,
+        "output": ""
+      },
+      "app_metadata_test": {
+        "run": 0,
+        "output": "PASS: matching installed metadata, cache divergence, fallback, rejected mismatches and explicit observed values.\n"
+      },
+      "native_profile_test": {
+        "run": 0,
+        "output": ""
+      },
+      "collision_features_test": {
+        "run": 0,
+        "output": ""
+      },
+      "backend_api_test": {
+        "run": 0,
+        "output": ""
+      },
+      "mobile_ui_test": {
+        "run": 0,
+        "output": ""
+      },
+      "speed_backend_test": {
+        "run": 0,
+        "output": ""
+      },
+      "python": {
+        "run": 0,
+        "output": ".........................s\n----------------------------------------------------------------------\nRan 26 tests in 0.052s\n\nOK (skipped=1)\n"
+      }
+    }
+  }
+}

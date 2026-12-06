@@ -1,0 +1,9 @@
+{
+  "vng": {
+    "required_api_count": 26,
+    "all_required_exports_present": true,
+    "all_optional_exports_present": true,
+    "framework_sha256": "bff835f9984cd01ced979d138b1dd096323f678f61f868b8f42d4a827e739491",
+    "device_tested": false
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "game": "VNG 2.34.1 / 235046",
+  "pc_source_zip_sha256": "2f277576d8d5d633d6aa239df575a793a420e568c4c73c6100306ca99dc63379",
+  "ios_dump_sha256": "74df65e8ea5a925eae23f4be86761c8b0926e59eac1e561544de3b7959851c0d",
+  "ios_framework_sha256": "bff835f9984cd01ced979d138b1dd096323f678f61f868b8f42d4a827e739491",
+  "field_contracts": [
+    {
+      "class": "KinematicControllerUnit",
+      "field": "_stableMoveSpd",
+      "type": "float",
+      "offset": "0x48"
+    },
+    {
+      "class": "KinematicControllerUnit",
+      "field": "_extraSpd",
+      "type": "float",
+      "offset": "0x50"
+    },
+    {
+      "class": "KinematicControllerUnit",
+      "field": "_buffMoveSpeed",
+      "type": "float",
+      "offset": "0x54"
+    },
+    {
+      "class": "KinematicControllerUnit",
+      "field": "_stableAirMoveSpeed",
+      "type": "float",
+      "offset": "0x7C"
+    },
+    {
+      "class": "KinematicControllerUnit",
+      "field": "_buffAirMoveSpeed",
+      "type": "float",
+      "offset": "0x5C"
+    },
+    {
+      "class": "KinematicControllerUnit",
+      "field": "_stableJumpSpeed",
+      "type": "float",
+      "offset": "0x9C"
+    },
+    {
+      "class": "KinematicControllerUnit",
+      "field": "_extraJump",
+      "type": "float",
+      "offset": "0xB0"
+    },
+    {
+      "class": "KinematicControllerUnit",
+      "field": "_buffJumpSpeed",
+      "type": "float",
+      "offset": "0x58"
+    },
+    {
+      "class": "KinematicControllerUnit",
+      "field": "_stableGravity",
+      "type": "Vector3",
+      "offset": "0xC0"
+    },
+    {
+      "class": "KinematicControllerUnit",
+      "field": "_buffGravity",
+      "type": "Vector3",
+      "offset": "0x60"
+    },
+    {
+      "class": "KinematicControllerUnit",
+      "field": "IgnoredColliders",
+      "type": "List<Collider>",
+      "offset": "0xB8"
+    },
+    {
+      "class": "KinematicControllerUnit",
+      "field": "Motor",
+      "type": "KinematicCharacterMotor",
+      "offset": "0x20"
+    },
+    {
+      "class": "KinematicCharacterMotor",
+      "field": "CharacterController",
+      "type": "ICharacterController",
+      "offset": "0x200"
+    },
+    {
+      "class": "KinematicCharacterMotor",
+      "field": "Capsule",
+      "type": "CapsuleCollider",
+      "offset": "0x20"
+    },
+    {
+      "class": "ActorBase",
+      "field": "actorControl",
+      "type": "IActorControl",
+      "offset": "0x68"
+    },
+    {
+      "class": "ActorBase",
+      "field": "<SUID>k__BackingField",
+      "type": "long",
+      "offset": "0x28"
+    },
+    {
+      "class": "ActorControl",
+      "field": "kunit",
+      "type": "KinematicControllerUnit",
+      "offset": "0xA0"
+    },
+    {
+      "class": "ActorControl",
+      "field": "actorBase",
+      "type": "ActorBase",
+      "offset": "0x40"
+    },
+    {
+      "class": "ActorControl",
+      "field": "_terminate",
+      "type": "bool",
+      "offset": "0xA8"
+    },
+    {
+      "class": "KinematicControllerKMG",
+      "field": "actorKMGPlayer",
+      "type": "ActorKMGPlayer",
+      "offset": "0x260"
+    },
+    {
+      "class": "KinematicControllerKMG",
+      "field": "deadLineTag",
+      "type": "string",
+      "offset": "0x268"
+    },
+    {
+      "class": "KinematicControllerKMG",
+      "field": "finishLineTag",
+      "type": "string",
+      "offset": "0x270"
+    },
+    {
+      "class": "KinematicControllerKMG",
+      "field": "deadBoxTag",
+      "type": "string",
+      "offset": "0x280"
+    },
+    {
+      "class": "ActorKMGPlayer",
+      "field": "isDie",
+      "type": "bool",
+      "offset": "0x402"
+    },
+    {
+      "class": "ActorKMGPlayer",
+      "field": "<CurrentCharacterState>k__BackingField",
+      "type": "ActorKMGPlayer.eCharacterState",
+      "offset": "0x400"
+    },
+    {
+      "class": "ActorMiniGameControl",
+      "field": "<IsUserWatchMode>k__BackingField",
+      "type": "bool",
+      "offset": "0x380"
+    },
+    {
+      "class": "ActorMiniGameControl",
+      "field": "<IsGoalIn>k__BackingField",
+      "type": "bool",
+      "offset": "0x2B2"
+    },
+    {
+      "class": "ActorMiniGameControl",
+      "field": "<IsDeathInGame>k__BackingField",
+      "type": "bool",
+      "offset": "0x2B0"
+    },
+    {
+      "class": "MiniGameKMGUnit",
+      "field": "isCurrentSuccess",
+      "type": "bool",
+      "offset": "0x19A"
+    },
+    {
+      "class": "MiniGameKMGUnit",
+      "field": "_targetResultStep",
+      "type": "MiniGameKMGUnit.eResultStep",
+      "offset": "0x1C8"
+    },
+    {
+      "class": "MiniGameKMGUnit",
+      "field": "PlayerActorControl",
+      "type": "ActorMiniGameControl",
+      "offset": "0x168"
+    },
+    {
+      "class": "MiniGameUnit",
+      "field": "currentBattleState",
+      "type": "GameBattleState",
+      "offset": "0x6C"
+    },
+    {
+      "class": "MiniGameKMGGreenRedLight",
+      "field": "_myActor",
+      "type": "ActorKMGPlayer",
+      "offset": "0x220"
+    },
+    {
+      "class": "MiniGameKMGGreenRedLight",
+      "field": "_isSendAttack",
+      "type": "bool",
+      "offset": "0x230"
+    }
+  ],
+  "binding_strategy": "Resolve by metadata name and validate field types; Speed additionally checks verified iOS offsets. No PC RVAs reused.",
+  "native_evidence_file": "native_feature_evidence.json",
+  "native_ios_build_tested": false,
+  "device_gameplay_tested": false
+}

@@ -1,0 +1,16 @@
+{
+  "extra_guard_fields": {
+    "<IsCanMove>k__BackingField": "0x2A8",
+    "<IsCanJump>k__BackingField": "0x2A9",
+    "<MaxHp>k__BackingField": "0x354",
+    "<CurrentHp>k__BackingField": "0x358"
+  },
+  "overlap_method": "UnityEngine.Physics.OverlapSphereNonAlloc(Vector3,float,Collider[],int,QueryTriggerInteraction)",
+  "overlap_rva_in_supplied_dump": "0xA5A0038",
+  "binding": "runtime metadata, no hardcoded call address",
+  "radius": 48,
+  "capacity": 1024,
+  "trigger_mode": 2,
+  "full_scene_collider_scan_for_guard": false,
+  "device_performance_measured": false
+}

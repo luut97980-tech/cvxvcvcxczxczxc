@@ -1,0 +1,23 @@
+{
+  "bundle": "com.vng.playtogether",
+  "version": "2.34.1",
+  "build": "235046",
+  "framework_uuid": "9e1f3ccb97373a57a2d9f76f2a84f7bb",
+  "native_binary_verified": true,
+  "clients": {
+    "vng": {
+      "bundle": "com.vng.playtogether",
+      "executable": "PLAYTOGETHERVNG",
+      "version": "2.34.1",
+      "build": "235046",
+      "dump_sha256": "74df65e8ea5a925eae23f4be86761c8b0926e59eac1e561544de3b7959851c0d",
+      "plist_sha256": "b9dda15fa22f2f7f7847316d35941fb34aa612a6acfadb4c1001ec343dcb62fa",
+      "framework_uuid": "9e1f3ccb97373a57a2d9f76f2a84f7bb",
+      "framework_sha256": "bff835f9984cd01ced979d138b1dd096323f678f61f868b8f42d4a827e739491",
+      "framework_size": 230572608,
+      "metadata_sha256": "134faa1683d12bd74182c1017160a5a3e3d802c1575ef88e9d27a3d5de497836",
+      "executable_sha256": "5bfa33597f392050e694736c48954b09bec1a7d6498a60512aa6e9f0d893c2e9"
+    }
+  },
+  "verification_scope": "Static inspection of supplied VNG files; no Xcode or iPhone execution"
+}
