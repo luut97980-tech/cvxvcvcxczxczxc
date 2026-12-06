@@ -1,0 +1,20 @@
+PTG iOS VNG 2.34.1 — GIỮ NÚT SPEED RỜI KHI THU GỌN
+
+Bấm G thu gọn bảng: vẫn hiện G nổi và nút Speed rời trên bản đỏ Speed.
+Nút Speed cho phép bật/tắt ngay khi bảng đang ẩn. Kéo để di chuyển nút.
+Nút G và Speed được tránh chồng lên nhau để không chạm nhầm.
+Nút Speed vẫn yêu cầu kết nối, key hợp lệ và backend hỗ trợ Speed như trước.
+Không tự bật Speed chỉ vì ẩn/hiện bảng. Khởi động game vẫn giữ luồng mở
+menu lần đầu bằng cử chỉ hai ngón tay chạm ba lần.
+Menu thường Speed đã có hành vi giữ nút rời khi ẩn; đã chạy kiểm tra lại.
+Bản NoSpeed không thêm chức năng Speed.
+
+CẦN BUILD LẠI source Speed đỏ, lấy VTMenu.dylib và menu-build.json từ cùng
+artifact, tạo IPA rồi ký/cài lại. Thay Python đơn lẻ không sửa giao diện native.
+Giữ toàn bộ bản sửa hồi sinh Speed, G nổi, manifest R7 và tiền tố key tùy chọn.
+
+KIỂM TRA
+Biên dịch/chạy mobile_ui_test.cpp cho Speed thường và đỏ trên Linux: qua.
+Kiểm tra nút còn hiện/nhận chạm khi ẩn, bật/tắt không mở bảng, drag không
+kích hoạt nhầm, tránh G và giới hạn safe area khi thay đổi kích thước.
+Chưa build Apple SDK hoặc thử UIKit/Metal trên iPhone thật.

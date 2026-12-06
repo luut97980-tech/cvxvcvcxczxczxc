@@ -1,0 +1,32 @@
+PTG — TÙY CHỌN 3 KÝ TỰ ĐẦU KEY
+
+WEB
+Thay app.py trên hosting và khởi động lại. Giữ nguyên cơ sở dữ liệu,
+file khóa ký, cổng, biến môi trường và lệnh chạy cũ.
+Trong form tạo key có ô '3 ký tự đầu của key'. Nhập PTG, ABC, D01 hoặc
+3 chữ/số ASCII bất kỳ (A–Z, 0–9). Chữ thường tự chuyển thành chữ hoa.
+Áp dụng cho lô tạo mới, cả key thường và VIP; không đổi key đã cấp.
+Để nguyên KCT nếu muốn tiếp tục dùng tiền tố cũ. Định dạng phần còn lại
+vẫn là 4 nhóm hex ngẫu nhiên, mỗi nhóm 8 ký tự.
+Ví dụ: PTG-XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX.
+Không sửa tiền tố của key đã cấp bằng tay: máy chủ tra toàn bộ mã key.
+
+MENU IOS
+Cả bốn source đã sửa kiểm tra định dạng và nhận/dán key đầy đủ có
+3 ký tự đầu tùy chọn. Vẫn cần đúng key tồn tại, còn hạn và được máy chủ
+cho phép; tính năng này không bỏ xác thực hay giới hạn key.
+CẦN BUILD LẠI DYLIB, TẠO IPA VÀ KÝ/CÀI LẠI trước khi dùng key tiền tố mới.
+Bản menu iOS cũ chỉ nhận KCT. Trong thời gian chưa cập nhật máy khách,
+hãy dùng KCT khi tạo key để không phát sinh lỗi định dạng.
+Dán đủ tiền tố. Nếu chỉ dán 32 ký tự hex không có tiền tố, bộ xử lý cũ
+vẫn mặc định KCT và không thể đoán tiền tố mới.
+Source PC/Windows không nằm trong bản cập nhật này; chưa xác nhận
+máy khách PC hiện tại nhận tiền tố mới.
+Giữ bản sửa G nổi và manifest Speed R7 của phiên bản trước.
+
+KIỂM TRA
+10 kiểm tra tiền tố: tạo/kích hoạt KCT/PTG/ABC/D01/123, chữ thường,
+từ chối tiền tố sai trước khi ghi DB, giữ key cũ, không cho sửa mã thành
+key hợp lệ, thu hồi key, form web và regex nhập/dán từ cả 4 source iOS.
+7 kiểm tra máy chủ Monitor: qua.
+Chưa biên dịch Objective-C++ bằng Apple SDK hoặc thử trên iPhone thật.

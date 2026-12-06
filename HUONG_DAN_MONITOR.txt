@@ -1,0 +1,40 @@
+PTG MONITOR — CÙNG MỘT FILE APP.PY / MỘT HOSTING
+
+1. Sao lưu app.py và cơ sở dữ liệu đang dùng. Thay app.py bằng bản này.
+2. Giữ nguyên thư mục dữ liệu, biến môi trường, cổng và lệnh chạy cũ. Khởi động lại hosting.
+3. Đăng nhập tài khoản admin/owner, mở /monitor hoặc nút PTG Theo dõi game.
+   Trang riêng nhưng chạy trong cùng tiến trình/cổng. Không cần Flask hay dịch vụ thứ hai.
+4. Build/cài một bản menu trong thư mục 1_Menu_thuong hoặc 2_Menu_do.
+   Các bản là source, chưa phải dylib/IPA đã build.
+5. Menu gửi mỗi 5 giây khi đang render và key đã hợp lệ; lỗi mạng lùi 30 giây.
+   Dùng cùng địa chỉ máy chủ key hiện có trong Plugin.mm: http://40.160.135.244:10005.
+   Nếu hosting của bạn dùng địa chỉ khác, phải cập nhật địa chỉ trong VTHttpPostJson
+   (cả socket và URL dự phòng) trước khi build. Chỉ cài app.py không khiến bản menu cũ gửi dữ liệu.
+
+Ý NGHĨA TRẠNG THÁI
+- Xanh: ESP/Line hiện có dữ liệu đầu ra. Không chứng minh game server chấp nhận thao tác.
+- Đỏ: thiếu binding khi chức năng bật hoặc exception backend được bắt; lỗi giữ 10 giây.
+- Vàng: bật nhưng chưa có bằng chứng, đang chuyển cảnh/chờ kết nối/chưa đúng điều kiện.
+  AutoReady/AutoHammer/Speed/SpamJump chưa có xác nhận hiệu quả trong bản monitor này,
+  nên không tự báo xanh từ trạng thái công tắc. Những lỗi không phát sinh exception
+  hoặc không có phép kiểm chứng vẫn có thể chỉ hiện vàng.
+- Xám: tắt, hoặc không có báo cáo mới trên 20 giây.
+  iOS có thể ngừng gửi khi ra nền/khóa màn hình. Không suy diễn là tất cả chức năng bị hỏng.
+- Map ID là map minigame backend đã nhận diện, có thể bằng 0/chưa xác định hoặc
+  giữ map đã quan sát gần nhất khi backend không quét map. Không phải bộ dò mọi map.
+
+DỮ LIỆU VÀ BÁO LỖI
+- Chỉ admin/owner xem dashboard. Endpoint nhận kiểm tra token + device khớp key còn hạn.
+- Báo cáo lưu mã thiết bị băm rút gọn, loại menu, map ID và trạng thái/mã lý do.
+- Không lưu token, key, chat, tên nhân vật hoặc UID vào bảng monitor.
+- Chỉ lưu bản trạng thái gần nhất mỗi thiết bị; hiển thị trong 24 giờ, tối đa 256 thiết bị.
+- Nút Tải báo cáo JSON trên web xuất snapshot để gửi lại trong cuộc trò chuyện này.
+  Không cần khôi phục nút Sao chép chẩn đoán trong menu. Không tự gửi dữ liệu cho ChatGPT.
+- Đây là bảng theo dõi, không thêm lệnh điều khiển game từ web.
+
+KIỂM TRA ĐÃ CHẠY
+- Python py_compile: qua.
+- 7 kiểm tra server, gồm HTTP xác thực/phân quyền, token sai, hết hạn/thu hồi,
+  loại bỏ dữ liệu nhạy cảm, chống báo xanh thiếu bằng chứng, rate limit và stale: qua.
+- Biên dịch/chạy backend_api_test.cpp cho cả 4 bản trên Linux: qua.
+- Chưa biên dịch Objective-C++ với Apple SDK, chưa thử trên iPhone hay hosting thật.

@@ -1,0 +1,95 @@
+BẢN CHỨC NĂNG R8: đọc HUONG_DAN_FEATURES_R8.txt trước. Build ID mới để duyệt:
+PTG-iOS-2.34.1-FeaturesR8. Public key và cơ chế xác minh chữ ký được giữ nguyên.
+Phần mô tả SignedR1 bên dưới là cơ chế xác thực, không phải revision installer.
+
+TRẠNG THÁI: ĐÃ GẮN PUBLIC KEY BẠN GỬI — 06/12/2026
+SHA-256 PKCS#1 DER: 13c1ec402331cc9ac2d994efbda4486fa5966ade8e8400014f84a49d1f8bae67
+
+Có thể dùng source hiện tại để build trên macOS/Xcode hoặc workflow đi kèm.
+Phần hướng dẫn xuất khóa bên dưới chỉ cần khi đổi khóa hoặc kiểm tra lại
+trên hosting. Không đổi private key đang chạy và không gửi private key.
+Chưa có phản hồi ký từ hosting để kiểm chứng trực tiếp cặp khóa; khóa ghim
+ở đây chính xác là file công khai bạn cung cấp.
+
+PTG iOS 2.34.1 — XÁC MINH GIẤY PHÉP CÓ CHỮ KÝ, SignedR1
+
+KHÓA CÔNG KHAI LÀ GÌ?
+Khác với key bán cho khách và token Discord. Máy chủ giữ private key để ký
+giấy phép; menu chỉ giữ public key để kiểm tra chữ ký đó. Public key có thể
+chia sẻ. Không gửi file data/license_signing_key.pem hoặc toàn bộ data.
+
+BƯỚC 1 — XUẤT PUBLIC KEY TRÊN ĐÚNG HOSTING
+1. Sao lưu app.py và toàn bộ data hiện có trước khi cập nhật.
+2. Thay app.py bằng bản mới trong gói. Giữ nguyên data và biến môi trường.
+3. Trong console/terminal hosting, tại thư mục chứa app.py, chạy:
+       python app.py export-ios-public
+   Nếu hosting dùng python3, thay python bằng python3.
+4. File tạo ra: data/ios_license_public_key.der
+   Chỉ cần gửi file .der này để gắn đúng khóa vào source.
+Lệnh chỉ đọc khóa ký hiện tại và xuất phần công khai. Không khởi động web/bot,
+không thay database, không tạo khóa mới khi thiếu khóa ký hiện tại. Nếu báo
+không có khóa, kiểm tra đúng thư mục hosting thay vì tạo một khóa mới tùy ý.
+
+BƯỚC 2 — GẮN KHÓA VÀ BUILD MENU
+Trong ZIP lớn có bốn ZIP source độc lập: menu thường/đỏ, có/không Speed.
+Giải nén bản cần dùng. Đặt ios_license_public_key.der cùng cấp build_dylib.sh.
+Trên macOS/Xcode chạy:
+       bash build_dylib.sh
+Script tự chuyển public DER thành src/license_trust.hpp rồi build.
+Workflow GitHub Actions cũng chạy script này; thêm file public DER vào repo
+source trước khi chạy workflow. File public DER không phải khóa bí mật.
+Nếu dùng CMake trực tiếp, chạy trước:
+       python3 scripts/generate_license_trust.py
+Bản cập nhật này đã gắn public key RSA-3072 bạn gửi vào cả bốn source.
+File DER và header configured=true đã có sẵn; không cần gửi lại hoặc tự sửa
+header. Script build vẫn kiểm tra/chuyển lại từ DER để giữ cấu hình nhất quán.
+Khóa trong tests/license_signature_fixtures.json chỉ dùng kiểm thử, không
+được đưa vào cấu hình phát hành.
+
+BƯỚC 3 — DUYỆT ĐÚNG BẢN PHÁT HÀNH
+Khởi động lại web bằng lệnh cũ sau khi cập nhật app.py. Giữ token Discord
+trong biến môi trường/.env hiện có, không chèn vào source.
+Sau khi build, ghép và ký IPA, nhập một key hợp lệ trên menu. Lần đầu máy chủ
+ghi nhận build PTG-iOS-2.34.1-FeaturesR8 và fingerprint dylib ở trạng thái chưa
+duyệt. Vào web quản trị, tìm mục Duyệt Bản Phát Hành (PC / iOS), kiểm tra đúng
+file do mình phát hành rồi duyệt đúng dòng đó. Sau đó nhập lại key trên menu.
+Đừng duyệt mọi dòng lạ. Dấu vân tay client gửi lên không phải chứng thực phần
+cứng và không tự chứng minh rằng file trên thiết bị chưa bị sửa.
+Hash là hash toàn file dylib; ký lại/đổi file có thể tạo hash khác cần duyệt.
+Bản iOS SignedR1 luôn yêu cầu duyệt thủ công, kể cả bật auto-approve cho PC.
+
+NHỮNG GÌ ĐÃ SỬA
+- Bốn menu xác minh chữ ký RSA-PSS SHA-256 trên ticket máy chủ; ràng buộc
+  nonce, thiết bị, token, phiên bản và hash file với đúng yêu cầu hiện tại.
+- Phản hồi ok:true đơn thuần, ticket sửa nội dung/chữ ký, thời hạn hết hoặc
+  callback từ yêu cầu cũ không được cấp phiên sử dụng.
+- Không dùng cờ license.valid trong settings làm quyền hoạt động khi mở lại.
+- Phiên chạy trong RAM tối đa 300 giây, gia hạn bằng ticket hợp lệ mới;
+  thời gian thiết bị ngủ cũng được tính vào phiên. Không nối dài vô hạn khi
+  mất mạng. Quá hạn hoặc bị từ chối sẽ dừng chức năng và yêu cầu xác minh lại.
+- Máy chủ /check đòi token đúng cùng device_id. Mất/sai token phải kích hoạt
+  lại bằng key, không còn tự khôi phục quyền chỉ từ mã thiết bị. Quy tắc này
+  cũng áp dụng cho client PC dùng API chung để tránh đường vòng qua API cũ.
+- Ticket iOS có hạn 300 giây; ticket desktop giữ hạn 20 giây như trước.
+- Giữ sửa Speed sau hồi sinh, G thu gọn và nút Speed rời trong bản nguồn.
+
+KẾT QUẢ KIỂM TRA NGÀY 06/12/2026
+40 tests máy chủ/web/bot qua, gồm 8 tests bảo vệ/xuất public key và 32 tests
+hồi quy Discord/web. Kết nối Discord/voice được giả lập, chưa đăng nhập thật.
+90 tests Python đóng gói iOS qua; 4 tests cần Apple SDK được bỏ qua trên Linux.
+22 chương trình test C++ portable được biên dịch bằng g++ và chạy thành công,
+bao gồm UI, backend, metadata, Speed và chính sách phiên.
+Đã kiểm tra định dạng ký RSA-PSS bằng cryptography và bộ sinh header public key.
+19 tình huống chữ ký được chuẩn bị để chạy verifier thật trên macOS/Xcode.
+Chưa biên dịch Plugin.mm, chưa build dylib bằng Apple SDK và chưa thử iPhone.
+Chưa thử bẻ khóa một dylib phát hành thật; đây là kiểm tra mã nguồn và mô phỏng
+đường xác thực. Báo cáo chi tiết nằm trong SECURITY_REVIEW.md.
+
+GIỚI HẠN CÒN LẠI
+Địa chỉ hiện tại vẫn dùng HTTP. Chữ ký chống giả giấy phép nhưng không mã hóa
+key/token trên đường truyền; cần cấu hình HTTPS riêng khi có domain/chứng chỉ.
+Thiết bị do đối phương kiểm soát vẫn có thể sửa code kiểm tra phía client;
+không có cam kết chống crack tuyệt đối. Các sửa này tăng độ chặt của xác thực,
+không phải remote attestation hay chống mọi hình thức sửa bộ nhớ.
+Không xóa/đổi private key máy chủ: làm vậy khiến mọi menu ghim khóa cũ không
+xác minh được. Nếu đổi khóa có chủ đích, phải build/phát hành lại menu.

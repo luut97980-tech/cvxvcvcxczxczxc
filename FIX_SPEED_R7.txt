@@ -1,0 +1,34 @@
+SỬA LỖI BỘ CÀI SPEED R7 — PTG iOS VNG 2.34.1
+
+NGUYÊN NHÂN
+Bản menu đỏ đã loại Spam nhảy khỏi UI và manifest build, nhưng script
+cài IPA cũ vẫn yêu cầu features có spam_jump. Vì vậy manifest đúng của
+bản đỏ bị từ chối ngay trước khi kiểm tra SHA.
+
+DÙNG BẢN VÁ NHỎ
+1. Giải nén gói này ra thư mục mới.
+2. Nếu đang dùng MENU ĐỎ SPEED: lấy file trong 2_Menu_do.
+   Nếu đang dùng MENU THƯỜNG SPEED: lấy file trong 1_Menu_thuong.
+3. Thay tao_ipa_menu.py cũ trong thư mục bạn đang chạy (hoặc dist/ artifact).
+4. Chạy script mới, chọn IPA gốc rồi VTMenu.dylib. Để menu-build.json
+   ngay cạnh VTMenu.dylib. Hai file này phải lấy cùng một artifact build.
+5. Không sửa features, revision hoặc SHA trong menu-build.json bằng tay.
+6. IPA kết quả vẫn cần ký hợp lệ bằng công cụ đang dùng trước khi cài.
+
+Nếu dylib + manifest đang có là cùng artifact của menu đỏ Speed đã bỏ
+Spam nhảy thì chỉ thay script là đủ cho lỗi manifest này; không cần
+build lại dylib vì thay đổi lần này chỉ ở bộ cài Python.
+Nếu thực tế chọn nhầm bản thường, NoSpeed hoặc R4/R5 thì phải lấy đúng
+artifact Speed R7. Bản vá không biến dylib NoSpeed thành bản có Speed.
+Các kiểm tra version/build/metadata/framework/SHA dylib vẫn được giữ.
+
+THAY ĐỔI
+- Menu đỏ Speed chấp nhận esp,line,auto_ready,auto_hammer,speed.
+- Menu thường Speed vẫn yêu cầu thêm spam_jump.
+- Thứ tự tên features có thể đổi nhưng không được thiếu/thừa/trùng.
+- Lỗi hiển thị tên biến thể, revision/features cần và đang nhận.
+
+KIỂM TRA
+25 tests bản Speed đỏ + 25 tests bản Speed thường: qua, gồm manifest
+được tạo bởi chính đoạn Python trong build_dylib.sh và đóng gói IPA giả lập.
+Không biên dịch lại dylib với Apple SDK, không thử IPA trên iPhone.

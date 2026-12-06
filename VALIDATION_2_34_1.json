@@ -1,0 +1,176 @@
+{
+  "deviceTested": false,
+  "dylibBuilt": false,
+  "results": [
+    {
+      "cmd": [
+        "python3",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/scripts/verify_ios_update.py",
+        "--vng",
+        "upload/dump(10).cs"
+      ],
+      "exit": 0,
+      "output": "{\n  \"ok\": true,\n  \"unique_fields\": 74,\n  \"source_bindings\": 82,\n  \"method_rva_entries\": 9,\n  \"dynamic_targets_per_client\": 48,\n  \"static_fields\": 4,\n  \"clients\": [\n    \"vng\"\n  ],\n  \"native_binary_verified\": false\n}\n"
+    },
+    {
+      "cmd": [
+        "python3",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/scripts/verify_speed_layout.py",
+        "--vng-dump",
+        "upload/dump(10).cs",
+        "--vng-framework",
+        "upload/UnityFramework(8)"
+      ],
+      "exit": 0,
+      "output": "{\"ok\": true, \"clients\": [\"vng\"], \"field_offsets\": [\"0x48\", \"0x7c\"], \"native_loads_checked\": 2}\n"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/tests",
+        "-p",
+        "test_ipa.py"
+      ],
+      "exit": 0,
+      "output": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.031s\n\nOK\n"
+    },
+    {
+      "cmd": [
+        "g++",
+        "-std=c++20",
+        "-O0",
+        "-Iios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/src",
+        "-Iios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/third_party/imgui",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/tests/app_metadata_test.cpp",
+        "-o",
+        "ios_validation/3_app_metadata_test"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "cmd": [
+        "/workspace/scratch/68a2bd3424eb/ios_validation/3_app_metadata_test"
+      ],
+      "exit": 0,
+      "output": "PASS: matching installed metadata, cache divergence, fallback, rejected mismatches and explicit observed values.\n"
+    },
+    {
+      "cmd": [
+        "g++",
+        "-std=c++20",
+        "-O0",
+        "-Iios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/src",
+        "-Iios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/third_party/imgui",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/tests/native_profile_test.cpp",
+        "-o",
+        "ios_validation/3_native_profile_test"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "cmd": [
+        "/workspace/scratch/68a2bd3424eb/ios_validation/3_native_profile_test"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "cmd": [
+        "g++",
+        "-std=c++20",
+        "-O0",
+        "-Iios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/src",
+        "-Iios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/third_party/imgui",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/tests/license_policy_test.cpp",
+        "-o",
+        "ios_validation/3_license_policy_test"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "cmd": [
+        "/workspace/scratch/68a2bd3424eb/ios_validation/3_license_policy_test"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "cmd": [
+        "g++",
+        "-std=c++20",
+        "-O0",
+        "-Iios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/src",
+        "-Iios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/third_party/imgui",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/tests/backend_api_test.cpp",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/src/game_backend.cpp",
+        "-o",
+        "ios_validation/3_backend_api_test"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "cmd": [
+        "/workspace/scratch/68a2bd3424eb/ios_validation/3_backend_api_test"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "cmd": [
+        "g++",
+        "-std=c++20",
+        "-O0",
+        "-Iios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/src",
+        "-Iios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/third_party/imgui",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/tests/speed_backend_test.cpp",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/src/game_backend.cpp",
+        "-o",
+        "ios_validation/3_speed_backend_test"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "cmd": [
+        "/workspace/scratch/68a2bd3424eb/ios_validation/3_speed_backend_test"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "cmd": [
+        "g++",
+        "-std=c++20",
+        "-O0",
+        "-Iios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/src",
+        "-Iios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/third_party/imgui",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/tests/mobile_ui_test.cpp",
+        "-DIMGUI_ENABLE_TEST_ENGINE",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/src/mobile_menu.cpp",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/third_party/imgui/imgui.cpp",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/third_party/imgui/imgui_draw.cpp",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/third_party/imgui/imgui_widgets.cpp",
+        "ios_work/2_Menu_do/PTG_2.34.0_VNG_Modern_Speed/third_party/imgui/imgui_tables.cpp",
+        "-o",
+        "ios_validation/3_mobile_ui_test"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "cmd": [
+        "/workspace/scratch/68a2bd3424eb/ios_validation/3_mobile_ui_test"
+      ],
+      "exit": 0,
+      "output": ""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+PTG iOS VNG 2.34.1 — SỬA NÚT G THU GỌN
+
+LỖI CŨ
+Menu đỏ return ngay khi visible=false và acceptsPoint cũng từ chối mọi
+điểm chạm, nên bấm G làm mất cả điểm mở lại. Phải dùng hai ngón tay
+chạm ba lần để gọi menu. Đây là lỗi UI, không phải thao tác tắt chức năng.
+
+ĐÃ SỬA CẢ MENU ĐỎ SPEED VÀ NOSPEED
+- G trên header thu gọn bảng thành nút G nổi 52x52.
+- Chạm G nổi mở lại bảng. Kéo G nổi để dời vị trí.
+- Hit-test chỉ nhận vùng nút G khi thu gọn, không chiếm toàn màn hình game.
+- Giữ các chức năng đang bật khi thu gọn/mở lại, không gọi Stop.
+- Nút được giới hạn trong safe area sau đổi màn hình/xoay máy.
+- Cử chỉ hai ngón tay chạm ba lần vẫn hoạt động dự phòng.
+- Ban đầu khởi động game vẫn không tự phủ nút lên màn đăng nhập. Mở
+  menu lần đầu bằng cử chỉ cũ; từ đó dùng G để thu gọn/mở lại.
+- Nút Speed rời vẫn hiện khi thu gọn bảng nếu đủ điều kiện kết nối/key.
+  Có thể bật/tắt Speed trực tiếp từ nút rời.
+- Hai bản menu thường không đổi. Giữ bản sửa manifest Speed R7 trước đó.
+
+CÁCH DÙNG
+1. Chọn source trong 2_Menu_do, đúng bản có/không Speed.
+2. Chạy lại workflow build hoặc build_dylib.sh trên macOS.
+3. Lấy VTMenu.dylib và menu-build.json từ cùng artifact build mới.
+4. Dùng tao_ipa_menu.py mới để tạo IPA từ IPA gốc rồi ký/cài lại.
+Không thể sửa dylib đã cài chỉ bằng thay file Python: cần build native mới.
+
+KIỂM TRA
+Hai bộ mobile_ui_test.cpp đã biên dịch và chạy qua trên Linux, gồm:
+khởi động ẩn, G thu gọn, vùng chạm G, drag không mở nhầm, mở lại 3 vòng,
+trạng thái chức năng được giữ và giới hạn safe area khi đổi kích thước.
+Chưa build Apple SDK/Metal, chưa kiểm tra cảm ứng UIKit trên iPhone thật.

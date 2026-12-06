@@ -1,0 +1,42 @@
+SỬA BẢO VỆ MINI KMG — VNG 2.34.1 / 235046
+
+LỖI ĐÃ TÁI HIỆN TRONG SOURCE CŨ
+Nhân vật còn sống nhưng ở trạng thái choáng/ngã bị loại khỏi điều kiện bảo vệ.
+Test dùng chính backend cũ thất bại ở trường hợp trạng thái Stun = 4.
+Đây là lỗi source xác định được; chưa có dữ liệu máy thật để kết luận đó là
+nguyên nhân duy nhất của việc bạn vẫn chết trên mọi map.
+
+BẢN SỬA
+- Giữ bảo vệ cho các trạng thái còn sống đã khai báo trong dump: đi/nhảy,
+  choáng, ngã, bị đè, xuống xe và các hoạt ảnh chưa phải kết quả.
+- Kiểm tra HP và các cờ chết/xem/kết thúc vòng. Cờ chết lưu từ lượt trước
+  không tự làm mất bảo vệ khi dữ liệu hiện tại xác nhận nhân vật còn sống.
+- Phân biệt yêu cầu về đích với kết quả thật: chỉ giữ bảo vệ qua cờ yêu cầu
+  khi đúng nhân vật của vòng hiện tại và chưa có luồng kết quả.
+- Quét collider nguy hiểm bằng Physics.OverlapSphereNonAlloc gần nhân vật,
+  tái sử dụng bộ đệm 1024 phần tử. Không quét toàn cảnh Collider cho Bất tử.
+  Phần Xuyên người không được đổi thuật toán trong lần sửa này.
+- Hiện trạng thái/lý do chờ ngay dưới Bất tử mini. Nếu controller không thuộc
+  KMG, báo rõ chưa hỗ trợ; nếu bộ đệm đầy, báo bảo vệ chưa đầy đủ.
+- Nếu thấy nhân vật chuyển từ đang được áp dụng sang chết/HP hết, Monitor
+  ghi nhận lỗi gần đây thay vì giữ trạng thái xanh. Chưa kết luận nguồn gây chết.
+- Giữ Speed bước 0.01x, nút rời, public key và xác minh giấy phép hiện có.
+
+PHẠM VI THỰC TẾ
+Đây vẫn là bảo vệ phía client trong mini KMG. Nó không sửa HP, không hồi sinh,
+không chặn toàn bộ lời gọi báo chết như hook bản PC, và không đổi kết quả máy
+chủ. Vì vậy KHÔNG có xác nhận bất tử mọi map hoặc miễn nhiễm loại từ server.
+Các loại controller/map khác cần xử lý riêng; nút sẽ hiện rõ chưa hỗ trợ.
+
+KIỂM TRA
+18 chương trình C++ qua trên bốn source: chính sách sống/chết, backend,
+va chạm, giao diện và hai bản Speed. 92 tests Python đóng gói qua; 4 tests
+Apple-native được bỏ qua. Các ca map là mô phỏng, không phải chơi trên iPhone.
+Test bản cũ thất bại ở trạng thái choáng; bản sửa qua cả ma trận trạng thái,
+HP hết, cờ cũ sau hồi sinh, yêu cầu đích, kết quả thật, xem và đổi map.
+
+CẦN BUILD LẠI
+Giải nén đúng source muốn dùng rồi build bằng macOS/Xcode hoặc workflow đi
+kèm. Dùng dylib và manifest cùng lần build. Sau khi ký IPA, nhập key để máy
+chủ ghi nhận hash, rồi duyệt đúng dòng trên web như các bản trước.
+Chưa build Plugin.mm bằng Apple SDK, chưa ký IPA và chưa thử trên iPhone.

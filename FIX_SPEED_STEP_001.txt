@@ -1,0 +1,10 @@
+SPEED BƯỚC 0.01x — VNG 2.34.1
+
+Bấm + từ 1.00x lên 1.01x, rồi 1.02x. Bấm - giảm đúng 0.01x mỗi lần.
+Áp dụng riêng Speed sảnh và Speed trò chơi trong cả hai bản có Speed.
+Giới hạn giữ 1.00–10.00x; menu, nút rời và trạng thái đều hiện hai số lẻ.
+Giá trị lưu cũ được đổi đơn vị an toàn, ví dụ 1.5x vẫn là 1.50x.
+
+Đã dùng số nguyên phần trăm để tránh cộng dồn sai số khi bấm nhiều lần.
+Các chức năng khác và public key đã gắn được giữ nguyên.
+Đây là source cần build lại; chưa build bằng Apple SDK hoặc thử trên iPhone.

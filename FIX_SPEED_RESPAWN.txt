@@ -1,0 +1,38 @@
+PTG iOS VNG 2.34.1 — SPEED SAU KHI RỚT CHẾT / HỒI SINH
+
+TRƯỜNG HỢP ĐÃ TÁI HIỆN
+Speed dừng khi IsDeathInGame bật. Với ActorKMGPlayer, cờ này có thể còn
+được giữ trong khi trạng thái sống hiện tại đã trở lại Idle/Jump/Falling.
+Bộ kiểm tra giả lập trước sửa cho kết quả 10 thay vì 15 khi chọn hệ số 1.5x.
+Ngoài ra GC handle có thể giữ managed wrapper của unit đã bị Unity hủy;
+việc cố khôi phục unit cũ có thể chặn nhận unit di chuyển mới.
+Đây là các trường hợp xác định từ source và fixture, chưa phải trace trên
+thiết bị của người dùng.
+
+ĐÃ SỬA CẢ SPEED THƯỜNG VÀ SPEED ĐỎ
+- Đọc isDie, IsUserWatchMode và CurrentCharacterState của ActorKMGPlayer.
+- Chỉ bỏ qua cờ chết cũ khi đủ dữ liệu xác nhận không chết, không xem trận,
+  trạng thái hiện tại là Idle/Jump/JumpDown/Falling.
+- Không ghi/xóa cờ chết hoặc thay đổi trạng thái sống của game.
+- Vẫn dừng Speed khi đang chết, đứng dậy, xem trận, bị loại hoặc về đích.
+- Bỏ GC handle của unit Unity đã hủy, không đọc/ghi field của unit đó.
+- Nhận unit mới và dùng mức Speed mini đã chọn; không nhân chồng tốc độ.
+- Tắt Speed trong lúc chết thì sau hồi sinh vẫn tắt.
+- Giữ sửa G nổi, manifest R7 và tiền tố key tùy chọn từ bản trước.
+- Hai bản NoSpeed không thay đổi.
+
+CÁCH CÀI
+Build lại source Speed đúng loại trong 1_Menu_thuong hoặc 2_Menu_do.
+Lấy VTMenu.dylib và menu-build.json từ cùng artifact build mới.
+Dùng script tao_ipa_menu.py của đúng biến thể để tạo IPA, ký và cài lại.
+Không chỉ thay script Python: sửa ở C++ nên cần dylib mới.
+Nếu cần chờ nhân vật/scene ổn định sau đổi actor, cơ chế chờ cũ vẫn còn.
+
+KIỂM TRA ĐÃ CHẠY
+- Test hồi sinh mới thất bại với source trước sửa, qua sau sửa.
+- speed_backend_test.cpp và backend_api_test.cpp: biên dịch/chạy qua cho
+  cả Speed thường và đỏ (4 chương trình test).
+- Có kiểm tra cờ chết cũ sau Idle, StandUp, trạng thái không xác định,
+  spectator, goal, unit cũ bị hủy, actor/controller mới và tắt Speed khi chết.
+- 25 kiểm tra đóng gói Python mỗi bản Speed, tổng 50: qua.
+- Chưa build dylib bằng Apple SDK, chưa thử Metal/UIKit trên iPhone thật.

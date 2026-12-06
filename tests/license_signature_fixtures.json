@@ -1,0 +1,328 @@
+{
+  "public_der": "MIIBigKCAYEAksRrNJl0UKZVAcF5M2GBbC3OI5EtFqi+iP1It9jpNceA5skZs+Ywgm/DfWJLZFhVh/8RXUbrACwLEEeAiPtKR1BikSAw0P7C6ZTQ+9Y/4oTOk+/t1oFxceDwjwPRVRembda4S+CRoJd32Q5BOGaVJLB0GCI6V1/O7ONR+Mub2ZHv9PcD5hT24RIN+wgA/NFLWrI5rT42pofyHWWifWFHXgBVqo7k7o+8E5Wyy2y3MMY/UkxyRhbcdC9b3HJ1BfgRRO+kOvhqvMQijVz4/Rnc2uz2YfQkex6KX+jzBp/x/1h28pCZ81MRWgSeV9CPaW/7xeT7jtkTUOcdNjkDipQS9w66vuxH0zLkpg85X1oF2ieQaLLW5GwvL03kbH64sD86dmTJvsrc2b50fl5sOl7MjqA2nwpCEJnmchqN/P7+S4sAmfhAXJ4wLgJeduimdjZuA4hg5i+IyTsDwAGpzORwcvWatgJIs6DJvlZ7wClYYzXvShM3GUql2KrQO22tdtpzAgMBAAE=",
+  "cases": [
+    {
+      "name": "valid",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "XS41JwmEKNqchZ_4VIpwXtEwqqlh3ZPZ8qws0QNxQNT_JYIhXO8bHjff96EQMJ8CI3VMDufn47zVMV_inCbRy0nvKLL6DnW8nwterOTCjA5ukeEyozJ32QV92EgxS8DEmKXURqnm_Hx5TqxAVwXe2CnQDqOPaE-9DahL8Zr1fQDDYLaTmgs2Ak4BnG3pK53OQ8GGU_83PO8rSezWCp8tCz6S3VKZ60pJvX4Qpr73glwRvQxAPVczzQasJO6hXW85AVY8S3p0kLZ5hoMFvc3UNWFQgCFwF3RGZrlOCvkvGDlyjieRPA_rePNgYQtibSQs8Bp5hJIMDfyNYYhZXuRfa2uNvhFb6VOlmWMifS75zziMLtRKJQmjHmXff4cKTnN6arBzp5GU8adIeTHYW0FpUrBFjITIIZfU_vOXouXmwU5MEpBhM_WJZhX1WzOJSZ_3hx6LBnWfdzmni6u5kDyA464YT1QZ1_EYREI3ZZiTUjdukmwkCqoP1myP3Lv8jcst"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": true
+    },
+    {
+      "name": "unsigned",
+      "response": {
+        "ok": true,
+        "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "wrong_token",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "U-d2GGluskTM9Ex1EK7wThGsBwwrkpgPlqjZT-zy6Ja2Dwamitgtwqfj8ZSJrZyJeHgUHA7RieKh7g74O0om5VJ2sDwONpJVtdNz6c_-nLnepX2-f_rHU1zjJLkPqDHPA0PCE6jIFRb5qOL2rVlWESxWVK4tru__VgByTcY8mdSwRJyhSVBqdSa7AiMoqjM6NKj9giGHRXJTKFUNWhrVE9CT8QOylZ9WUKqWpzmmT0qbz4xfDAoePpreDwaCAEG5pi740b1ngyDZM-CSAfITWLGndMgOmfQvGcI82OhVPhygHjWTMqb3067BkR7GFQFcY5OzVKMwdPKsnuSLbenSNpl5kzecmYzbRc-igLqrJlfI5qstyhgAOsN8h-W0_Cb-s11BpEC1TfqaWgz-c382wQ5FstPs5ZeB2Qj8IYF1pu5kdoRlQ_sERRWxLfvC-BgXWo2r7Z7_CvvWrrCqPOiiGrqdxcMSoRyEoQkyw6cWcr-xHikeFAJMTyLMJ5ZcJNPW"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "wrong_nonce",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "e6qbCxEwEmPiGnaUtZZCFajfz0xsAmMf_nrbT2zk5K0KDwS7ciSYUi7NcIbpSfssKezTnmGDJ3Dxg5MybhZ6eSMXHBZh7oApOWcj61or3nAAYTSvveJ5VNv7fTQY22q8O5g5GEHIp8gebq4PFzijYhVMGb1SHRFBYwGO9JBlOvbUY4hoergY_Ikhz2B1L5mknzG5HENYjh5D5ey4iLX2JWjXeXuQKbG2Pz4WbpLPbNu93pfj1Md2bMBDWcTXW2hBuMCbxTvjVbYSoZrDh7oGPOu2sr2WD_O0nF6pUfKuzQYoLrvW_OXtdvu3jW4F32PDGYXgHGgndcKCnr0gAovotz9C4Njl2accUP6HoLv8327WFVgDOBw3Cg8hRls8myAzZ_LyNdf4AWUoBdJsd7IMPyidPnxQ1gb6GADqmBC4c_qRKnRBNV6reTg9vvy9X_LxrGlw6Maviau33KGHZrRxmTyQlzxsf_CK0eEzxa1jkTsRNstklHyLscpONHy95Tf3"
+      },
+      "request": {
+        "nonce": "mismatch",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "wrong_device_id",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "Bqy377YKvse8TJbgAuLaxU9UDvEtnF6AyGD5HF5CKuMqGpR3WaYIX9V9jcB3uPfdEmBrl6jjXVHhxbKUgDLT9tODZV9grO1nxYQ749KmzWY93ZKM4epBBIwrO29X4nwxCHPWvWyzqFIv-rnZpx_W6eACytTzNaY7H3CiqMXjFHkzA0j3LIYQobcXu5L6SU-ZJs0mNyc76FLJgOU00avfxT5tX0HTlSX1WoMv5oSstr7UfkUHyYS4qE1_S3vJsbgjlX3zf3IbeJxuVUeaDclb2SWGwZfgTzfceeux5R6rXw36m2Mc95aFyN5bK-vK1pr9mA7Y8FwvZRL_V4xhL7e-KUri7_2zB_Bu8YZ0GDJbQ7ooV4gfd9ss8ZPntb7syX_MzGqzZ8zkLGz4biwi2q98U77Q4SNoTknNO8MXazyILO5tVCJvFr2j1t8vEIQcbX8gb0iks_B72fVfPXtomsbyicCAfYffr2l3rFrPp7JIuvjhcLnKzJVommkemvan1W67"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "mismatch",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "wrong_build_id",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "PfdLgF3VhozLaBOgRGoJJ706djgJTagNVFGOHgBKBJPsL3O6V1JOo4lfUQfncWNlecDGHmitxHMNmtsbOGLiCf2COWLUkP2D9GreL4qxj_3EIpK5RGH2XDVSajiyuo4DHPYnwJUyE-d18vuFl2_GNNQMrsik2OTKJ1-SCefDmbNOLZicqdIj8txDBp7gi61F2h4qjieb_NwDdwiHVc_-hNnoPdldPOwV37IiOWn4cWkWl60ZaYEZBwf_JfItQqJZVD27j1lruzrqJbfdGq217pZ_Tgpys5aemyT2c4RL0_E-_aD-zHqRhscaNH4MIl2AlgDoZ_LJlI4sH-hRwq-3nFsZ9NfeUZohrzK-wtriosqt6hHaoim4G5UOivu8QpMUCP4B1mrWvmetQTtP92ZwxzTIh0Y8cXU8NMSbAH7h39Y3a-ZrzPZQpWvRNnDMUjauLtnM8AsxCtfSVHBVE2yJeHpFe-sQsSSbitDv7XeVFsdb8Sxp0bO6T3LvSyyZoeac"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "mismatch",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "wrong_image_sha256",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "Gd38pC6NX92-fP7TmG5S1xCQmfbLDMYa2UmXTsN6KwgvGAsexOm-o74tYgBPU9GJ6sx_dgC-KT1Zqhku-2xXk6b-oVtt22JNHUrsxGj-uj5LVLUGOOTKY9OMzp9fm7e-P27BqDGWPikTq8t-6cvmisXVud5vch8dlNqHk5mvge9U3C_yShm0-2LBEqM6-77D8t50Myx2uhkfglxMbplCe0wKAKSmFGCMUCejHv-Hnc0EEVJKFWHJ-Z8YKflnlT2B8axHCkFB7XwDGSlk2Ky12-fW2Rq8ffvBbv0VJC3rrE1nKf3t0CfoNyks89BRBKNBNI8Z4TT3q_l9jJgxQbpGMCOsPgrKXo3QkRpcbO0bs7kN5ARqjiQYq1Enp5YRM6oNe65tx1KI3gtvHXvvXfiLnjvNlf_eVaubfg3fjkClm3czpYOQyo1OJqi26tY-NGTUxtR1EkVdEUyGRyfq_1vJ45DfmIbgEYXSaliKrcwSwS0yYPHQ2SB5ztz6FI2ORNPh"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "mismatch"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "claim_expires_at",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcxOTk5OTksImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "djT7M1G2UyayG-X4SEC0TZXDfTOfDZLYYF16KVTEoqj1-rw8-wp7IbGKHZ5b9_Y5Wt3aSDvTViEJAEN5QoBlDOIifLvRc-SfEir9MCXRp5lCskXoan8fgoVyV6S5Ecs0wlno1YGzDzt2KQdkwH1gSnrLf7Qsevum1dOg9yXLHhhcpdHzHzsVR4JY6rNa-IB6SJZqUYG-rqHLSyEyGLTw2VEWlmzb5e6MFWhj5cEj4uBErAYjRD_8LeCRlmI9Ptp4k1Suy6JfbhoulvC9_G_Du2v7PU5aWKsDFwd_IsZPSnBLpHqyHoWT-VwL3ZFqKpChOl3Wb3qzKx2ahkkoe_TfRyjGtj81GTBXdWqULaBe34_LrYPrQqv3lELnUFgpVq5f2S4RTUwgif19Km4vu_q1ar0hCZbD2n3Mjs9zUMgoVhQrUkPuwO8LHROc8P_zWG3AWXqMePb2HJpw_BDbQDnWghtdRhqZwYRdSXOaa3JY8Wdwwd81O2_rAgpuzG7wUhNO"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "claim_valid_until",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MTk5OTk5fQ",
+        "signature": "AA2lPBTzwY_Oz-XwYjHFJlcTsZX_eFBCgsfuqOJVVuPiKWiuSoYiq91QSO3BRszpyRK06h1cFEX3ZTk35MAoLiU92uENs_vLg9VnRwCHYmX9Rr3hEkOPd_y3Z3KGB6AHfj5myElXgq71_4_zpZQgAQxWjqfZmTEw44XnL9UpNePSrWk15AqLpGFFc1AOgMs8PCsfKGzNZyHnz-xTNKMat_OELaE9o45oxq1o7ILFZiYLSzkBf9kfactlu_GiKDF5PYGUTVNJoS-_0qmrkOF-eQHEEG_zm4Ss7-6dx1qeTvDJS2oCgu5fq4mr0b8hAnf-otl1rTV256jSNrj578vfIEfhwnWjgnZzPn5E6KzlH27fCApBrv6AQ4JJ_zQigCaLY0K9Sy_aXW7J8PNXIvNIhnb1XA8XfUeUuCPbWWko5tzr7nDbLMtzh3l3MDVCBJIibjQ8aGN7yjznX9GYu9R246Kw_LZFCepm3WMtjKNDSO0Fy5xICtcN_pA2eRpBhCf2"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "claim_issued_at",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDM2MDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "aRDdJRadyAT-iEdm_AtwlmXXWnSjvJv2bEv1esOPi5--Zx3dN8iYwGYzu9bmvwi7lidc39-SsIIROWNPEWVcGGrmsDoDI2rDoNCCCukHS_tnGgBKbFaqusajOg03rqH07TENagrbUtYK63wBY-HOS2Xz9vITr68E1Oq0MXr5fRvaywQA5S2KyRmOBDYzDcRDx-U-eMAqsC19W_HOzpb5XLtdxlHUvlAfz0OjlmjE_ZlmwvczMIIbfQr1cGpQDZDEk0A5UAD63J6g9WzzbKcUjRwmGj3gcGqmdlaBxFSB-KiAgNKMOQHN82tJ1GQLHaEWzglHHLz40Doz1T6qlnjt3GSIsqRy0nyIFQuwChLQwYL2YnuDcN8RkNca9G-_s6EB3SmKHx25oCPXrE7-PX35c31qdRhQaolLQOBGREfG01NigUykZMTjpGWHrsvNq86opnfz3P2VvLWdiQkgt9IejqdV-N7MLImsp0xm_vQcrZHZ8ttPfDHj44nvu4EGxtkJ"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "claim_schema",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjp0cnVlLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "Exni2zz8bvlI2sTE-Qq2-YB5eiwVVVlnhu3rIQd5W7oVjkGuO6_AnD_fMhfzqcqHMmrUlStxc1lJeyJCaXACvbjVm7sE7cwMlwNldviU7OkJaLd5Na0fNvbnJ1PkAnBmBAVOa7ZBfK9Xj82zvPNeOVuaHlTUtifiouZeV5KfVKVDIsojFklnguT21d57qMv-O_1tKZwwtNtsO-EswS2u25ZUFYYh-fr2SurPydLgpcml0aPWzSM5Wab_rZodQo5Y7rxysXRbvFZcsKlWFr1X_EKFqtMN6Irh8xSQs8YJiSJHcu3HSR1odZuOxVfk1wn5qtHBMPrxFttNqi4wgeOQOmIN5XN0nESCw-vAaRr_PdFNr5qmCP2tdFUdlZ42le2GbRTXgo7Y1dpXp6I-sIpwGL9auwcCUR5eU9NIsW64wq3s6Z0GrMjWmvBrwjw4RtVxVcrDzmIzvs4yub2a5043y92Fhs553um2-aO7yHzmVGRrur4igFjyhF0NYxn98dJj"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "claim_ok",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6MSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "hjDmqjI94RdJTbntpIjQonq86JTyY9Ve7y8IICwHq177n9tpSda2Os87ZJmClpSYXoulZLFiIrI8IzLcGq8nE4w6cHrOGmA8vrDf_ugRoFojWerH3GjdzwmRNeg4zZtMPg16N2J0iB8WL5B3q38d4lg5wshoBbJ6SeJvbHwGXhS9syKXne6Z36Ysn7iT-9uc77vOBS9axaBms7Xutg9KkAaOxQdltHrxgfTjytD9OUFplnBIBi0K8oquo8BaHJvuln6c1ufSChkGJ4Q_KqIEMAQNjttJUcvLZeZqtyUqmBjgPdU58sUgiFLX-3Z7NipktmAcUQxc3vEPzMLXPn_hUC3c-UnrZEbtbqjCOGKnfGHpTX4n3mWwRN2Tj0rHYqLwvJjriD4LpsB_RrfViYNvi_RmFzKrQz6cS0ZBp046gMkIRIcwqKS-jY7t37B9acJ1Np-yQNbOTOYrhl6xnGbdoz_pqVVfF9NNRbHVsqnfrq1lEGWuxMGvyPF0Qrgw9_94"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "claim_issuer",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6Im90aGVyIiwibGljZW5zZV9pZCI6MTIsIm5vbmNlIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsIm9rIjp0cnVlLCJwcm9kdWN0IjoiQGtob25nY29naWxha2hvbmd0aGUiLCJzY2hlbWEiOjEsInNlY3VyaXR5X3Byb3RvY29sIjoyLCJ0b2tlbl9zaGEyNTYiOiJiZDBkYjJlMTczZTg5ZTlkYzRmNGYxMjYzY2I0ZmFjMGFmMzM1YmM5MzljMTY1NjE1NWQ2ZTQ3MzgwNTZmMGNlIiwidmFsaWRfdW50aWwiOjE4MDcyMDAzMDB9",
+        "signature": "g2ft7meCQ0vq4gxGm62FN7mU2-gUGHDBtXhF7IcQzpdyGlle5aCKkFvksgAqHrgGQWjEitJvYDDi9SXJs_3SppHY4JDv5OTTVslDtiTtVFM0u2DNZ6Kiz-P_KJU-nEeIw_Y2dkESZ9mVi7GXFdiIpe3L6R-PK3GcrT0dreCi_2oPl76NRmjGTbBrwhvKhtoaXZDOapJ-iccpA2giRy9CwUpa1OFOExPIdBRyKTjBLG8a89S4qYxMkZR1Ul968zYi0gO3BCs9a_bQevRNIRsHh45MSYV20eHHb757LCy1vkn4tZQyXn57YQ7lGl5muyRZIXSJFGnIa7bzOF_E3i0yrNGwkK9eIRn_r-Q0oEJFWxzVzKNZwizsegIRAXdZu4595vYBDYWkC6LMMLdQfamkrPpxU48ZFVEIa81ZiXkW-L8l7z4pY3I-vhvdlGuMHo_MmYmwYoriJq_iYB3znYEsV9sSuxUCVobkx5XZuLKSbtGvSGNT9muHvOuHRXsXCtN0"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "claim_product",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6Im90aGVyIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "ju_wWjTE-ubRDOWaJ4BaRk9cwwZUCM1iDOTRL_jgdT5vSRlMBxm-9aAbGbfFRff25gPpDHsqXJpbGC_ShKKfZZ5wBIMAMRjvPA2MDKVu1kowZp4sB-Vh4MJAbK3w-8OWCIz0xHAcD8zX8aWC1WXNyU24IJHlw6Ettz0ZMDOW-6iPpo0-zq7Fae38Kx6Hc8VQo35EAGcOu8pAfEPvaByjelkIKgzgdkwIkF5qaitGlI1Hqa5FX31LMlMcysSf8vDSax2Gl5PYkbl4JvQG7lkMhUeeLcZbtAVacYNJ3_qI6v4O75PiOY2Poeok8CfYnP7roBv4Eai8nzgM2aEVXz1MDdBMcbx9WjFZ1y0os4j4PjRHtLaiZcshZYa95aB8M6mjjeWTYT3vpjo7M-mO_0nptgwVPKD9Kd2mx62g4--ZFfCue1sUMG_VXyI-qiPiW7RzybkD5P2qY4eFL2lGTlzBuExc_7zKdoBkMUAWiF9D_uM2kVBlUcthqOagOLUknvp9"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "claim_license_id",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjAsIm5vbmNlIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsIm9rIjp0cnVlLCJwcm9kdWN0IjoiQGtob25nY29naWxha2hvbmd0aGUiLCJzY2hlbWEiOjEsInNlY3VyaXR5X3Byb3RvY29sIjoyLCJ0b2tlbl9zaGEyNTYiOiJiZDBkYjJlMTczZTg5ZTlkYzRmNGYxMjYzY2I0ZmFjMGFmMzM1YmM5MzljMTY1NjE1NWQ2ZTQ3MzgwNTZmMGNlIiwidmFsaWRfdW50aWwiOjE4MDcyMDAzMDB9",
+        "signature": "SVitYUPT3e2SSVYjEJ_ONbaZpIJxrq9hpslXHc8SDp7ysC6KYnhY8tJGQVbLairkZ6y1l6HABzUz1fca6YDvfoZqHS_Iko_SSY2Usg2-l5NAXiqOu3_mXEeniMklNRQPs8qR9wisYevGiX67J2fxtB2rS0D7ivmeRJLf--TYwR1DUohcuRfKtAix00hQH4CijAxzCFWgjWk00IqR7uX_yE5X7wtdDBpavCA46eYci-RMfnkwvZ5lrMOyeIL5cGsGcngdJuyznJo8pwRuCZwxW91GgNvGghz1PNnvh2-HP1GFL0copOq4DktiUHU8BYW8kjTU0PvRZC0RAve5YPkLnVM7lbpLMsCjyy4ivm_x7jBlEdlfUy6KSvU_OwIUMf7eZ7bYO2WCC__qrZGtCBtrjUu69HpleltF_OkRw9-24tUJn8gU5lH4wgBPBkRU7W_8m6CG3cWY4tKU2yoqGpKNIsVZrxdxGCIdB5b1cvCyyPmYTi5KLe2Qk6hFdWClDBco"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "claim_security_protocol",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MSwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "DeMxM326Gh8yyOfkrDdEvg7UeNy0dsbLnWo7Mk_n6086VQS0dMN7F7sLCP4StFXpHccqCpNu_3XvH_iuRgTJLxG2IOKgpPJi40q5dDEAET-TThur9w5dEmMJmOxlfTvUFj_de67OgdIjUJ96jvligk420cytyRiort4nWv4yubkDqRClt65P3xaJg_TMq7aqvGAZJz-KdsV9XNMwt4_b5BPSdQoy44LCMb6q3WrL9YQCYBnEFFff5QzFCHqhssoZmY14rpwlFQUsk5KcqFZ9MAe6fa4HMflaGoQFMm9terfo-gF55bAaSSW30TSwbBtMIHufLznJ0zdNqFMXWwyihfJ0YoIPWjNNNaXT-b8LFe8GaxnyUEvE8qCUqU1nRVxXKWXlTqo1OCMFcwflrp2kOsudB8ZpTx2YA_dHbU5ad0dtL90bDVcLgugSj9dE9090lAMhBC_DgMS7mO6XqB2s24mIpLaEmB23HLlPoXTxs0ksTJYkI0QxqG6AZwWRmqSa"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "tampered_signature",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "A0R-hO_T8Ayq_mYMm7Dl84K7EELwiNr-x9_ww1JZ3lLs-I9CpfONSqamsuKCV2Rnb1EwfeOpAi_G2ZUPWsTstpE3klnxyOWn6o8RuBRM67VShys2DC57en3cXVn9f6Cn9kEg8OPUE7zavx8gGl4umZXjcX2LiOr66YRlfKUKwCOF4m4hU7ANMcthpOTt4xkdfkdU1hQi81YPQvBuX9UvrxYV3keVdz4SQrM2dKge8aAKWnXfyS5rAAUGUQEyuKL04jVJyclCLaLEWYPn5NKAPq6i5Tw6Y1RXLNMsK6Ozo_oMT_MskvFZQzm_aSAFqUb0kwIKqCS0692AYhDJAcE6tuPtCkKHGW-l463gGOzZe1wYJ83ioybgykH4X9nsqogjHKbMrhXErTse4y6yslgs1ig78fsgWq-PTBrCC5RwP8QwPJfYJOEvEPP5X6EDNyx_0iu2UDteTfzKAImEG53GMN9UPJd0YirRoruQvnBY5SAIEQZo3Jj_XZNN8-nkB5kt"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "tampered_body",
+      "response": {
+        "ok": true,
+        "ticket": "eyJzY2hlbWEiOiAxLCAib2siOiB0cnVlLCAiaXNzdWVyIjogImtleWRlc2stbGljZW5zZS12MSIsICJwcm9kdWN0IjogIkBraG9uZ2NvZ2lsYWtob25ndGhlIiwgImxpY2Vuc2VfaWQiOiAxMiwgIm5vbmNlIjogImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCAiZGV2aWNlX2lkIjogImJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmIiLCAiYnVpbGRfaWQiOiAiUFRHLWlPUy0yLjM0LjEtU2lnbmVkUjEiLCAiaW1hZ2Vfc2hhMjU2IjogImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCAidG9rZW5fc2hhMjU2IjogImJkMGRiMmUxNzNlODllOWRjNGY0ZjEyNjNjYjRmYWMwYWYzMzViYzkzOWMxNjU2MTU1ZDZlNDczODA1NmYwY2UiLCAiaXNzdWVkX2F0IjogMTgwNzIwMDAwMCwgInZhbGlkX3VudGlsIjogMTgwNzIwMDMwMCwgImV4cGlyZXNfYXQiOiAxOTA3MTk5OTk5LCAic2VjdXJpdHlfcHJvdG9jb2wiOiAyfQ",
+        "signature": "jZ5p-sI90Gv6SE6I41gCQ95RPQ4bXftsJx1l-jaDd60BIuUV86jdnC2ydq0fyZCt8UIVmmn-Zy-OBYiuOyArpnm13qxcL-O-y4l5AqEqBVtmTBrvKSyNnzEifZg-FqwOaups12mK2RfQQnpqqrxHtegVtz_y8t9aM8rG9ioMwB6pqAIP33z-rVx-fal32TgwPQk2ewax3Zy8sSbY5lVJL3d-yrFvlGm2AFUBm2_JrbyQO2eIZNFuRMzKGycpGgyKw_9ZaZD1OBLoiJOJTy4xMsDLg6iwiBXFmp7intB4-56XhluZRPChOPswwRR4lYX8HkqIJuAFLGuDBaLXGymgCN88yCFb5XwtLOHQ3H1nulVCJrHIdcbmIPp9JalttSLQLW2QN4o1_9trNt69rtIvLaW0QdlTrwGpvP_2WtRRBY4EnumMhJCT8v5DEIlUJCREK2xEbfF6AN1MRL2JPI1Bacqw_StnQMkM2c77ZQTU5yc-GOAt5A1vcWf0DsWwSjvG"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    },
+    {
+      "name": "response_has_error",
+      "response": {
+        "ok": true,
+        "ticket": "eyJidWlsZF9pZCI6IlBURy1pT1MtMi4zNC4xLVNpZ25lZFIxIiwiZGV2aWNlX2lkIjoiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYiIsImV4cGlyZXNfYXQiOjE4MDcyODY0MDAsImltYWdlX3NoYTI1NiI6ImNjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MiLCJpc3N1ZWRfYXQiOjE4MDcyMDAwMDAsImlzc3VlciI6ImtleWRlc2stbGljZW5zZS12MSIsImxpY2Vuc2VfaWQiOjEyLCJub25jZSI6ImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLCJvayI6dHJ1ZSwicHJvZHVjdCI6IkBraG9uZ2NvZ2lsYWtob25ndGhlIiwic2NoZW1hIjoxLCJzZWN1cml0eV9wcm90b2NvbCI6MiwidG9rZW5fc2hhMjU2IjoiYmQwZGIyZTE3M2U4OWU5ZGM0ZjRmMTI2M2NiNGZhYzBhZjMzNWJjOTM5YzE2NTYxNTVkNmU0NzM4MDU2ZjBjZSIsInZhbGlkX3VudGlsIjoxODA3MjAwMzAwfQ",
+        "signature": "XS41JwmEKNqchZ_4VIpwXtEwqqlh3ZPZ8qws0QNxQNT_JYIhXO8bHjff96EQMJ8CI3VMDufn47zVMV_inCbRy0nvKLL6DnW8nwterOTCjA5ukeEyozJ32QV92EgxS8DEmKXURqnm_Hx5TqxAVwXe2CnQDqOPaE-9DahL8Zr1fQDDYLaTmgs2Ak4BnG3pK53OQ8GGU_83PO8rSezWCp8tCz6S3VKZ60pJvX4Qpr73glwRvQxAPVczzQasJO6hXW85AVY8S3p0kLZ5hoMFvc3UNWFQgCFwF3RGZrlOCvkvGDlyjieRPA_rePNgYQtibSQs8Bp5hJIMDfyNYYhZXuRfa2uNvhFb6VOlmWMifS75zziMLtRKJQmjHmXff4cKTnN6arBzp5GU8adIeTHYW0FpUrBFjITIIZfU_vOXouXmwU5MEpBhM_WJZhX1WzOJSZ_3hx6LBnWfdzmni6u5kDyA464YT1QZ1_EYREI3ZZiTUjdukmwkCqoP1myP3Lv8jcst",
+        "error": "revoked"
+      },
+      "request": {
+        "nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "device_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "build_id": "PTG-iOS-2.34.1-SignedR1",
+        "image_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "wall": 1807200000,
+      "accept": false
+    }
+  ]
+}

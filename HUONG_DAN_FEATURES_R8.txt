@@ -1,0 +1,59 @@
+PTG iOS Features R8 — VNG 2.34.1 / build 235046
+
+Gói có 4 source riêng: Menu thường / Menu đỏ, mỗi loại có bản Speed và
+Không Speed. Xuyên người, Bất tử mini và mục chọn NÚT RỜI có ở cả 4 bản.
+Speed 1.0–10.0x có trong hai bản Speed; hai bản Không Speed giữ không có Speed.
+
+CÁCH DÙNG
+1. Bật Xuyên người hoặc Bất tử mini trong menu như các công tắc còn lại.
+2. Mở mục NÚT RỜI, đánh dấu chức năng nào muốn có nút riêng. Có thể chọn
+   nhiều chức năng cùng lúc. Bỏ dấu chỉ ẩn nút đó, không tắt chức năng.
+3. Thu gọn menu: các nút đã chọn vẫn hiện. Chạm để bật/tắt, kéo để đổi vị trí.
+   Vị trí và danh sách nút được lưu; các chức năng vẫn khởi động ở trạng thái
+   TẮT như bản trước. Nút chỉ nhận chạm trong đúng vùng hiển thị của nó.
+4. Speed chỉnh riêng cho Sảnh và Trò chơi, từng bước 0.01x, từ 1.00 tới 10.00x.
+   1.0x trả giá trị gốc. Chết/hồi sinh/đổi controller sẽ nhận lại đúng nhân vật,
+   không tự tắt lựa chọn Speed và không nhân dồn lên giá trị đã chỉnh.
+
+ĐÃ ĐỐI CHIẾU BẢN PC
+- Đọc Hi_Menu_U448_Hole_ESP_Fix_Source.zip, phần phase và movement/mini guard.
+- Không chép RVA Windows sang iOS. Dùng dump(10).cs và UnityFramework(8) khớp
+  profile VNG 2.34.1; 34 trường cần dùng được ghi trong FEATURE_CONTRACTS_R8.json.
+- Speed nhân chạy, tốc độ trên không và vận tốc nhảy theo hệ số f; nhân cả
+  hai thành phần trọng lực theo f², giữ quan hệ quỹ đạo như cách bản PC làm.
+  Snapshot/khôi phục chỉ áp dụng lên các giá trị còn đúng do menu vừa ghi.
+- Xuyên người lấy collider dưới cây nhân vật khác và capsule qua chuỗi
+  ActorControl -> kunit -> Motor -> Capsule, kể cả capsule ngoài cây hiển thị.
+  iOS dùng IgnoredColliders của controller local để bỏ va chạm, giữ hình nhân
+  vật và không tắt collider thế giới hoặc capsule của bạn.
+- Bất tử mini dùng tag DeadBox/DeadLine từ unit hiện tại để bỏ va chạm với vật
+  gây chết. Tag về đích luôn được ưu tiên giữ lại. Với Đèn đỏ đèn xanh, chỉ
+  áp dụng cờ kiểm tra hành động khi đúng game, đúng người và vòng đang chạy.
+  Trạng thái này được khôi phục khi tắt, chết, xem, về đích hoặc kết thúc vòng.
+
+GIỚI HẠN CỦA BẤT TỬ MINI
+Đây là bảo vệ phía client, cùng giới hạn cơ bản của bản PC đã đọc. Không sửa
+HP, không tự hồi sinh và không thay kết quả máy chủ. Sát thương hoặc quyết
+định loại từ máy chủ vẫn có thể có hiệu lực. Chưa thử các map trên iPhone thật.
+Nếu metadata/list chưa sẵn sàng, chức năng báo chờ/lỗi thay vì giả báo áp dụng.
+
+WEB / MONITOR
+Thay app.py bằng bản đi kèm để web nhận thêm phase và mini_guard. Giữ nguyên
+thư mục data, khóa ký, token Discord và lệnh chạy hosting hiện có. Không tạo
+khóa ký mới. Bot /join, /leave, bảng giá và nút download được giữ nguyên.
+Monitor chỉ báo xanh cho chức năng mới khi backend có dữ liệu xác nhận đã
+áp dụng phía client; không có đối tượng phù hợp thì báo chờ, lỗi thì báo đỏ.
+
+BUILD
+Public key RSA bạn gửi đã có trong từng source và header đã được tạo sẵn.
+Giải nén source cần dùng, trên macOS/Xcode chạy: bash build_dylib.sh
+Hoặc dùng workflow GitHub Actions đi kèm source như trước.
+Manifest của bản mới là revision 8, đầy đủ danh sách chức năng của từng bản.
+Không ghép manifest R8 với dylib cũ hoặc tự sửa manifest để vượt kiểm tra.
+Sau khi ghép và ký IPA, dùng key hợp lệ để máy chủ ghi nhận bản phát hành
+PTG-iOS-2.34.1-FeaturesR8, rồi duyệt đúng dòng/hash trên web quản trị.
+
+KIỂM TRA VÀ PHẠM VI XÁC NHẬN
+Xem FEATURE_PORT_R8.md và analysis/FEATURE_PORT_R8_VALIDATION.json trong source.
+Kiểm tra C++/Unity mô phỏng và đóng gói chạy trên Linux. Chưa build Plugin.mm
+bằng Apple SDK, chưa ký IPA và chưa xác nhận hiệu quả khi chơi trên iPhone.
